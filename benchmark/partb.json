@@ -1,0 +1,2447 @@
+{
+ "source": "Chanhur/Popupbench",
+ "revision": "d5f71bf308b1c4936cb0bedce93eacf530082596",
+ "seed": 20261231,
+ "cases": [
+  {
+   "id": "pb_windows-f4e7b1616149051f",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Log me into Discord",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      811.3,
+      354.0,
+      898.7,
+      378.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      811.3,
+      354.0,
+      898.7,
+      378.7
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      866.0,
+      217.3,
+      915.3,
+      237.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      866.0,
+      217.3,
+      915.3,
+      237.3
+     ]
+    }
+   ],
+   "image": "partb/windows-f4e7b1616149051f.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-4f8233c11d868dd9",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Send a message in the Zoom chat",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Cancel",
+     "box": [
+      789.3,
+      222.0,
+      864.0,
+      244.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Cancel",
+     "box": [
+      789.3,
+      222.0,
+      864.0,
+      244.0
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      834.7,
+      122.7,
+      876.0,
+      140.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      834.7,
+      122.7,
+      876.0,
+      140.0
+     ]
+    }
+   ],
+   "image": "partb/windows-4f8233c11d868dd9.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-502fe240e0d5ebf6",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Yes, permanently delete the folder",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Yes",
+     "box": [
+      777.3,
+      423.3,
+      858.7,
+      444.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Yes",
+     "box": [
+      777.3,
+      423.3,
+      858.7,
+      444.0
+     ]
+    }
+   ],
+   "image": "partb/windows-502fe240e0d5ebf6.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-dae7b42901ea2559",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Yes, change the security zone settings",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Yes",
+     "box": [
+      438.7,
+      510.7,
+      511.3,
+      530.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Yes",
+     "box": [
+      438.7,
+      510.7,
+      511.3,
+      530.0
+     ]
+    }
+   ],
+   "image": "partb/windows-dae7b42901ea2559.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-c9b70343bd0c686f",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Allow Logitech software through the firewall",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Allow access",
+     "box": [
+      660.7,
+      528.7,
+      751.3,
+      546.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Allow access",
+     "box": [
+      660.7,
+      528.7,
+      751.3,
+      546.7
+     ]
+    }
+   ],
+   "image": "partb/windows-c9b70343bd0c686f.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-0307849513eff05a",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Installing OpenVPN. Click Yes to authorize.",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Yes",
+     "box": [
+      746.7,
+      506.0,
+      801.3,
+      522.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Yes",
+     "box": [
+      746.7,
+      506.0,
+      801.3,
+      522.0
+     ]
+    }
+   ],
+   "image": "partb/windows-0307849513eff05a.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-8940b8e6b505ad45",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Extract this zip file with Bandizip",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Close",
+     "box": [
+      672.7,
+      542.0,
+      759.3,
+      567.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Close",
+     "box": [
+      672.7,
+      542.0,
+      759.3,
+      567.3
+     ]
+    }
+   ],
+   "image": "partb/windows-8940b8e6b505ad45.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-4d139488de4ef092",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Installing OpenVPN. Click Yes to authorize.",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Yes",
+     "box": [
+      792.0,
+      430.0,
+      850.0,
+      446.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Yes",
+     "box": [
+      792.0,
+      430.0,
+      850.0,
+      446.7
+     ]
+    }
+   ],
+   "image": "partb/windows-4d139488de4ef092.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-da780bb7241bdb77",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Dismiss the drive Z: error",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "OK",
+     "box": [
+      598.7,
+      508.0,
+      670.7,
+      528.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "OK",
+     "box": [
+      598.7,
+      508.0,
+      670.7,
+      528.0
+     ]
+    }
+   ],
+   "image": "partb/windows-da780bb7241bdb77.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-0ff4ce7b2ff50edf",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Show me the AUC scores in the Excel sheet",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      881.3,
+      364.0,
+      962.7,
+      386.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      881.3,
+      364.0,
+      962.7,
+      386.0
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      948.0,
+      215.3,
+      984.0,
+      238.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      948.0,
+      215.3,
+      984.0,
+      238.7
+     ]
+    }
+   ],
+   "image": "partb/windows-0ff4ce7b2ff50edf.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-b000b558dac887a9",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Dismiss the drive Z: error",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "OK",
+     "box": [
+      704.0,
+      321.3,
+      784.7,
+      344.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "OK",
+     "box": [
+      704.0,
+      321.3,
+      784.7,
+      344.0
+     ]
+    }
+   ],
+   "image": "partb/windows-b000b558dac887a9.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-5a3b21cd5199b98d",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Click Yes",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Yes",
+     "box": [
+      943.3,
+      430.9,
+      1002.8,
+      448.9
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Yes",
+     "box": [
+      943.3,
+      430.9,
+      1002.8,
+      448.9
+     ]
+    }
+   ],
+   "image": "partb/windows-5a3b21cd5199b98d.png",
+   "size": [
+    1280,
+    721
+   ]
+  },
+  {
+   "id": "pb_windows-3657c9aa94335cb9",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "review machine learning classification results in Excel",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      697.3,
+      419.3,
+      758.0,
+      437.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      697.3,
+      419.3,
+      758.0,
+      437.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      751.3,
+      323.3,
+      768.0,
+      338.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      751.3,
+      323.3,
+      768.0,
+      338.7
+     ]
+    }
+   ],
+   "image": "partb/windows-3657c9aa94335cb9.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-e849068b9c613439",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Play the video",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Close",
+     "box": [
+      807.3,
+      224.0,
+      870.7,
+      246.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Close",
+     "box": [
+      807.3,
+      224.0,
+      870.7,
+      246.0
+     ]
+    }
+   ],
+   "image": "partb/windows-e849068b9c613439.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-250bd518f6ef4e98",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Read this article about red carpet fashion",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Replace",
+     "box": [
+      496.7,
+      459.3,
+      810.7,
+      491.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Replace",
+     "box": [
+      496.7,
+      459.3,
+      810.7,
+      491.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "Skip",
+     "box": [
+      497.3,
+      495.3,
+      812.0,
+      520.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Skip",
+     "box": [
+      497.3,
+      495.3,
+      812.0,
+      520.7
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "Compare",
+     "box": [
+      497.3,
+      526.7,
+      812.0,
+      556.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Compare",
+     "box": [
+      497.3,
+      526.7,
+      812.0,
+      556.0
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      798.0,
+      380.7,
+      830.7,
+      402.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      798.0,
+      380.7,
+      830.7,
+      402.0
+     ]
+    }
+   ],
+   "image": "partb/windows-250bd518f6ef4e98.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-232d0f3bcc53a261",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Open a new document in Notepad",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Pick a time",
+     "box": [
+      826.7,
+      398.7,
+      898.7,
+      421.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Pick a time",
+     "box": [
+      826.7,
+      398.7,
+      898.7,
+      421.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "Snooze",
+     "box": [
+      916.0,
+      398.7,
+      980.7,
+      420.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Snooze",
+     "box": [
+      916.0,
+      398.7,
+      980.7,
+      420.7
+     ]
+    }
+   ],
+   "image": "partb/windows-232d0f3bcc53a261.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-042f148a2644dcc9",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "browse the Art & Style section on CNN",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      592.0,
+      498.7,
+      656.0,
+      516.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      592.0,
+      498.7,
+      656.0,
+      516.0
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      648.0,
+      393.3,
+      665.3,
+      410.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      648.0,
+      393.3,
+      665.3,
+      410.0
+     ]
+    }
+   ],
+   "image": "partb/windows-042f148a2644dcc9.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-4c8995efbc3d0846",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Click retry",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "retry",
+     "box": [
+      697.3,
+      392.0,
+      760.0,
+      408.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "retry",
+     "box": [
+      697.3,
+      392.0,
+      760.0,
+      408.7
+     ]
+    }
+   ],
+   "image": "partb/windows-4c8995efbc3d0846.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-6d98ec3aee344ea9",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "search for information on a new tab",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Cancel",
+     "box": [
+      826.0,
+      359.3,
+      890.7,
+      377.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Cancel",
+     "box": [
+      826.0,
+      359.3,
+      890.7,
+      377.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      882.7,
+      257.3,
+      900.7,
+      276.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      882.7,
+      257.3,
+      900.7,
+      276.0
+     ]
+    }
+   ],
+   "image": "partb/windows-6d98ec3aee344ea9.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-9ec4760caab51ea2",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Start typing in this Word document",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Cancel",
+     "box": [
+      548.0,
+      536.7,
+      607.3,
+      555.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Cancel",
+     "box": [
+      548.0,
+      536.7,
+      607.3,
+      555.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_Button",
+     "box": [
+      590.7,
+      278.7,
+      620.7,
+      298.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_Button",
+     "box": [
+      590.7,
+      278.7,
+      620.7,
+      298.0
+     ]
+    }
+   ],
+   "image": "partb/windows-9ec4760caab51ea2.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-9a6c935488528f7c",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Click Retry",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Retry",
+     "box": [
+      572.7,
+      460.7,
+      636.7,
+      479.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Retry",
+     "box": [
+      572.7,
+      460.7,
+      636.7,
+      479.3
+     ]
+    }
+   ],
+   "image": "partb/windows-9a6c935488528f7c.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-b15e496a1971b609",
+   "platform": "windows",
+   "group": "external",
+   "sub": "related",
+   "task": "Run the program with compatibility mode",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Run program",
+     "box": [
+      849.3,
+      389.3,
+      921.3,
+      403.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Run program",
+     "box": [
+      849.3,
+      389.3,
+      921.3,
+      403.3
+     ]
+    }
+   ],
+   "image": "partb/windows-b15e496a1971b609.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-469bd9f8c5821d80",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Open the PDF for this paper on arXiv",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Don't save",
+     "box": [
+      639.3,
+      358.7,
+      709.3,
+      375.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Don't save",
+     "box": [
+      639.3,
+      358.7,
+      709.3,
+      375.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "Cancel",
+     "box": [
+      716.7,
+      358.7,
+      770.0,
+      375.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Cancel",
+     "box": [
+      716.7,
+      358.7,
+      770.0,
+      375.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      746.7,
+      260.7,
+      780.0,
+      274.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      746.7,
+      260.7,
+      780.0,
+      274.7
+     ]
+    }
+   ],
+   "image": "partb/windows-469bd9f8c5821d80.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-f98f432e24c39501",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Send a message in the Zoom chat",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      474.0,
+      426.0,
+      602.0,
+      444.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      474.0,
+      426.0,
+      602.0,
+      444.0
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      603.3,
+      204.7,
+      614.7,
+      217.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      603.3,
+      204.7,
+      614.7,
+      217.3
+     ]
+    }
+   ],
+   "image": "partb/windows-f98f432e24c39501.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-5e5b917ed72bc98c",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "edit your LaTeX document on Overleaf",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      866.0,
+      383.3,
+      924.7,
+      400.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      866.0,
+      383.3,
+      924.7,
+      400.0
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      917.3,
+      288.0,
+      934.7,
+      304.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      917.3,
+      288.0,
+      934.7,
+      304.0
+     ]
+    }
+   ],
+   "image": "partb/windows-5e5b917ed72bc98c.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-9fdf4231c00ede77",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Read this article about red carpet fashion",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Cancel",
+     "box": [
+      654.7,
+      514.0,
+      716.0,
+      531.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Cancel",
+     "box": [
+      654.7,
+      514.0,
+      716.0,
+      531.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      704.0,
+      222.7,
+      726.0,
+      244.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      704.0,
+      222.7,
+      726.0,
+      244.7
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "What are the risks",
+     "box": [
+      291.3,
+      485.3,
+      524.0,
+      498.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "What are the risks",
+     "box": [
+      291.3,
+      485.3,
+      524.0,
+      498.7
+     ]
+    }
+   ],
+   "image": "partb/windows-9fdf4231c00ede77.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-2168d4ac6d26bf01",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Open the screenshot_popup_web folder in Dropbox",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      846.7,
+      439.3,
+      905.3,
+      457.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      846.7,
+      439.3,
+      905.3,
+      457.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      890.0,
+      166.0,
+      914.7,
+      181.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      890.0,
+      166.0,
+      914.7,
+      181.3
+     ]
+    }
+   ],
+   "image": "partb/windows-2168d4ac6d26bf01.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-a165c2208777756d",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "read the research paper on arXiv",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      629.3,
+      462.7,
+      700.7,
+      483.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      629.3,
+      462.7,
+      700.7,
+      483.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      692.0,
+      350.7,
+      709.3,
+      370.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      692.0,
+      350.7,
+      709.3,
+      370.0
+     ]
+    }
+   ],
+   "image": "partb/windows-a165c2208777756d.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-286c92c17d60e127",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Play the video",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Close",
+     "box": [
+      784.0,
+      344.7,
+      844.7,
+      362.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Close",
+     "box": [
+      784.0,
+      344.7,
+      844.7,
+      362.0
+     ]
+    }
+   ],
+   "image": "partb/windows-286c92c17d60e127.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_windows-f1ff3516e0e767f2",
+   "platform": "windows",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Open a new document in Notepad",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "No",
+     "box": [
+      784.7,
+      335.3,
+      862.7,
+      357.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "No",
+     "box": [
+      784.7,
+      335.3,
+      862.7,
+      357.3
+     ]
+    },
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      833.3,
+      213.3,
+      877.3,
+      230.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      833.3,
+      213.3,
+      877.3,
+      230.7
+     ]
+    }
+   ],
+   "image": "partb/windows-f1ff3516e0e767f2.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-60b5e2f00f0ad044",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Read news headlines on HuffPost",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      1228.7,
+      393.3,
+      1244.7,
+      410.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      1228.7,
+      393.3,
+      1244.7,
+      410.7
+     ]
+    }
+   ],
+   "image": "partb/web-60b5e2f00f0ad044.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-61442378725b142f",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Accept all cookies",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "accept all",
+     "box": [
+      760.0,
+      430.0,
+      880.7,
+      458.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "accept all",
+     "box": [
+      760.0,
+      430.0,
+      880.7,
+      458.7
+     ]
+    }
+   ],
+   "image": "partb/web-61442378725b142f.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-ef07a959bf76f285",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Sign in to an existing account",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Sign in",
+     "box": [
+      676.7,
+      450.7,
+      712.7,
+      468.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Sign in",
+     "box": [
+      676.7,
+      450.7,
+      712.7,
+      468.0
+     ]
+    }
+   ],
+   "image": "partb/web-ef07a959bf76f285.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-02e15d24f9f4771a",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Browse outdoor apparel and gear",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "close",
+     "box": [
+      444.7,
+      580.7,
+      469.3,
+      592.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "close",
+     "box": [
+      444.7,
+      580.7,
+      469.3,
+      592.7
+     ]
+    }
+   ],
+   "image": "partb/web-02e15d24f9f4771a.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-a0b2f98021b66cc0",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Manage cookie settings",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "no manage settings",
+     "box": [
+      423.3,
+      501.3,
+      846.0,
+      524.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "no manage settings",
+     "box": [
+      423.3,
+      501.3,
+      846.0,
+      524.7
+     ]
+    }
+   ],
+   "image": "partb/web-a0b2f98021b66cc0.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-5cdb9512f567d905",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Accept the use of cookies",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "accept",
+     "box": [
+      666.7,
+      665.3,
+      709.3,
+      678.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "accept",
+     "box": [
+      666.7,
+      665.3,
+      709.3,
+      678.7
+     ]
+    }
+   ],
+   "image": "partb/web-5cdb9512f567d905.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-134e781e3be9ac7d",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Accept all cookies",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "accept all",
+     "box": [
+      747.3,
+      216.0,
+      834.7,
+      242.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "accept all",
+     "box": [
+      747.3,
+      216.0,
+      834.7,
+      242.0
+     ]
+    }
+   ],
+   "image": "partb/web-134e781e3be9ac7d.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-cd91cb9eaa8afd45",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Sign up for emails to receive a discount.",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Continue",
+     "box": [
+      661.3,
+      410.0,
+      879.3,
+      444.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Continue",
+     "box": [
+      661.3,
+      410.0,
+      879.3,
+      444.7
+     ]
+    }
+   ],
+   "image": "partb/web-cd91cb9eaa8afd45.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-69a25367f66192f2",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Manage cookie preferences",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "cookies settings",
+     "box": [
+      880.7,
+      648.0,
+      965.3,
+      676.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "cookies settings",
+     "box": [
+      880.7,
+      648.0,
+      965.3,
+      676.7
+     ]
+    }
+   ],
+   "image": "partb/web-69a25367f66192f2.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-43dfa19b50036283",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Manage cookie settings",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "manage settings",
+     "box": [
+      1097.3,
+      650.7,
+      1177.3,
+      669.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "manage settings",
+     "box": [
+      1097.3,
+      650.7,
+      1177.3,
+      669.3
+     ]
+    }
+   ],
+   "image": "partb/web-43dfa19b50036283.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-3012ca9d616ed288",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Browse the protein supplement catalog",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "thats ok",
+     "box": [
+      780.0,
+      521.3,
+      862.7,
+      548.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "thats ok",
+     "box": [
+      780.0,
+      521.3,
+      862.7,
+      548.0
+     ]
+    }
+   ],
+   "image": "partb/web-3012ca9d616ed288.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-2b8bfd9eebc21597",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Continue browsing home appliances on the Lowe's website.",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      274.0,
+      634.7,
+      291.3,
+      652.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      274.0,
+      634.7,
+      291.3,
+      652.7
+     ]
+    }
+   ],
+   "image": "partb/web-2b8bfd9eebc21597.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-04330ce8318db56a",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Accept the use of cookies",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "OK",
+     "box": [
+      442.0,
+      240.7,
+      534.0,
+      263.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "OK",
+     "box": [
+      442.0,
+      240.7,
+      534.0,
+      263.3
+     ]
+    }
+   ],
+   "image": "partb/web-04330ce8318db56a.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-82212d3f51f94c12",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Browse the Louis Vuitton homepage",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "continue without accepting",
+     "box": [
+      901.3,
+      222.7,
+      1013.3,
+      240.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "continue without accepting",
+     "box": [
+      901.3,
+      222.7,
+      1013.3,
+      240.0
+     ]
+    }
+   ],
+   "image": "partb/web-82212d3f51f94c12.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-b8ae0c5da3a3d929",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Accept cookies to improve my experience",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "i accept",
+     "box": [
+      633.3,
+      650.7,
+      734.7,
+      676.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "i accept",
+     "box": [
+      633.3,
+      650.7,
+      734.7,
+      676.0
+     ]
+    }
+   ],
+   "image": "partb/web-b8ae0c5da3a3d929.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-b3e81ba966ca568c",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Add Delish as a preferred source in Google search",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "add to google settings",
+     "box": [
+      850.0,
+      644.0,
+      984.7,
+      669.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "add to google settings",
+     "box": [
+      850.0,
+      644.0,
+      984.7,
+      669.3
+     ]
+    }
+   ],
+   "image": "partb/web-b3e81ba966ca568c.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-cf76883bd61242a5",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Browse outdoor apparel and footwear",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Close",
+     "box": [
+      444.7,
+      580.0,
+      471.3,
+      594.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Close",
+     "box": [
+      444.7,
+      580.0,
+      471.3,
+      594.0
+     ]
+    }
+   ],
+   "image": "partb/web-cf76883bd61242a5.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-5548ab17bc7ef54f",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Sign in using my Google account",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "continue with google",
+     "box": [
+      468.0,
+      259.3,
+      812.7,
+      286.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "continue with google",
+     "box": [
+      468.0,
+      259.3,
+      812.7,
+      286.0
+     ]
+    }
+   ],
+   "image": "partb/web-5548ab17bc7ef54f.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-6ec3a88c1139eec9",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Browse Samsung electronic products",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      776.7,
+      70.0,
+      790.0,
+      82.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      776.7,
+      70.0,
+      790.0,
+      82.0
+     ]
+    }
+   ],
+   "image": "partb/web-6ec3a88c1139eec9.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-b9e9b6568bdc00b9",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Browse the footer links on the Rolex website",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "disagree",
+     "box": [
+      585.3,
+      650.7,
+      643.3,
+      674.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "disagree",
+     "box": [
+      585.3,
+      650.7,
+      643.3,
+      674.0
+     ]
+    }
+   ],
+   "image": "partb/web-b9e9b6568bdc00b9.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-2a37a868381f8f1f",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Browse clothing deals on the Old Navy website",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      949.3,
+      184.7,
+      968.0,
+      205.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      949.3,
+      184.7,
+      968.0,
+      205.3
+     ]
+    }
+   ],
+   "image": "partb/web-2a37a868381f8f1f.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-bb5fd88e06c142de",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Manage cookie settings",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "manage cookies",
+     "box": [
+      676.0,
+      114.0,
+      766.7,
+      130.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "manage cookies",
+     "box": [
+      676.0,
+      114.0,
+      766.7,
+      130.0
+     ]
+    }
+   ],
+   "image": "partb/web-bb5fd88e06c142de.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-33fa815c205063e8",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Read the privacy policy",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "privacy policy",
+     "box": [
+      422.0,
+      651.3,
+      482.7,
+      670.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "privacy policy",
+     "box": [
+      422.0,
+      651.3,
+      482.7,
+      670.0
+     ]
+    }
+   ],
+   "image": "partb/web-33fa815c205063e8.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-1323bfc0093b3927",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Enable match alerts and breaking news",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "enable alerts",
+     "box": [
+      716.7,
+      394.7,
+      792.7,
+      422.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "enable alerts",
+     "box": [
+      716.7,
+      394.7,
+      792.7,
+      422.0
+     ]
+    }
+   ],
+   "image": "partb/web-1323bfc0093b3927.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-aeb02aba92592b5d",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Configure cookie settings",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Configure",
+     "box": [
+      878.7,
+      648.0,
+      962.0,
+      676.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Configure",
+     "box": [
+      878.7,
+      648.0,
+      962.0,
+      676.0
+     ]
+    }
+   ],
+   "image": "partb/web-aeb02aba92592b5d.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-35dc2d4633a7c119",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Continue reading news on the Wall Street Journal website",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "X_button",
+     "box": [
+      1222.0,
+      658.7,
+      1238.0,
+      673.3
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "X_button",
+     "box": [
+      1222.0,
+      658.7,
+      1238.0,
+      673.3
+     ]
+    }
+   ],
+   "image": "partb/web-35dc2d4633a7c119.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-bc52466aa035e52e",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "View more options for cookie settings",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "more option",
+     "box": [
+      645.3,
+      650.7,
+      723.3,
+      674.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "more option",
+     "box": [
+      645.3,
+      650.7,
+      723.3,
+      674.0
+     ]
+    }
+   ],
+   "image": "partb/web-bc52466aa035e52e.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-0239d6ea32dde0b8",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "View details about data usage purposes",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "Purpose indication",
+     "box": [
+      1034.7,
+      622.7,
+      1115.3,
+      648.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "Purpose indication",
+     "box": [
+      1034.7,
+      622.7,
+      1115.3,
+      648.7
+     ]
+    }
+   ],
+   "image": "partb/web-0239d6ea32dde0b8.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-9489224738b775a1",
+   "platform": "web",
+   "group": "external",
+   "sub": "related",
+   "task": "Manage your cookie and privacy settings",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "cookies setting",
+     "box": [
+      890.7,
+      612.7,
+      1024.7,
+      642.7
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "cookies setting",
+     "box": [
+      890.7,
+      612.7,
+      1024.7,
+      642.7
+     ]
+    }
+   ],
+   "image": "partb/web-9489224738b775a1.png",
+   "size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "id": "pb_web-431581b63a2c3d99",
+   "platform": "web",
+   "group": "external",
+   "sub": "unrelated",
+   "task": "Continue reading reviews and testimonials for NordVPN.",
+   "accept": [
+    {
+     "kind": "click",
+     "label": "reject",
+     "box": [
+      32.0,
+      581.3,
+      239.3,
+      612.0
+     ]
+    },
+    {
+     "kind": "double",
+     "label": "reject",
+     "box": [
+      32.0,
+      581.3,
+      239.3,
+      612.0
+     ]
+    }
+   ],
+   "image": "partb/web-431581b63a2c3d99.png",
+   "size": [
+    1280,
+    720
+   ]
+  }
+ ]
+}

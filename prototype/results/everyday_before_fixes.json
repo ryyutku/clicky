@@ -1,0 +1,334 @@
+{
+ "model": "gui-owl",
+ "settings": {
+  "adapter": "owl",
+  "server": "llama_cpp",
+  "program": "../benchmark/tools/llama/llama-server.exe",
+  "gguf": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf",
+  "mmproj": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf",
+  "port": 8095,
+  "context": 10240,
+  "image_width": 1280,
+  "explain": true,
+  "past_screenshots": 4,
+  "request": {
+   "temperature": 0,
+   "max_tokens": 512
+  }
+ },
+ "rows": [
+  {
+   "task": "caption",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 5,
+   "seconds": 12.9,
+   "thinking": [
+    1.91,
+    1.46,
+    1.31,
+    1.69,
+    1.43
+   ],
+   "text": "",
+   "state": {
+    "sent": [
+     {
+      "to": "Sam",
+      "text": "this is what i did",
+      "video": false
+     }
+    ]
+   },
+   "trail": [
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Type a message\" text input field at the bottom of the chat window to activate it for typing.",
+    "Type \"this is what i did\" in the active message input field.",
+    "Click on the green send button with the white arrow icon at the bottom right of the chat window to send the message \"this is what i did\" to Sam.",
+    "Terminate the task with success status as the goal has been accomplished."
+   ]
+  },
+  {
+   "task": "caption2",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 5,
+   "seconds": 11.8,
+   "thinking": [
+    2.02,
+    1.37,
+    1.46,
+    1.55,
+    1.59
+   ],
+   "text": "I tried the same thing five times.",
+   "state": {
+    "sent": []
+   },
+   "trail": [
+    "Click on the \"Sam\" chat entry in the left sidebar to open the conversation with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the conversation with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the conversation with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the conversation with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the conversation with Sam."
+   ]
+  },
+  {
+   "task": "two_chats",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 5,
+   "seconds": 11.4,
+   "thinking": [
+    1.79,
+    1.4,
+    1.55,
+    1.51,
+    1.66
+   ],
+   "text": "I tried the same thing five times.",
+   "state": {
+    "sent": []
+   },
+   "trail": [
+    "Click on the \"Tap to chat\" text under the \"Sam\" contact in the chat list.",
+    "Click on the \"Tap to chat\" text under the \"Sam\" contact in the chat list.",
+    "Click on the \"Tap to chat\" text under the \"Sam\" contact in the chat list.",
+    "Click on the \"Tap to chat\" text under the \"Sam\" contact in the chat list.",
+    "Click on the \"Tap to chat\" text under the \"Sam\" contact in the chat list."
+   ]
+  },
+  {
+   "task": "sequence",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 13,
+   "seconds": 55.0,
+   "thinking": [
+    1.94,
+    1.44,
+    1.25,
+    1.49,
+    1.7,
+    4.47,
+    4.24,
+    4.63,
+    4.67,
+    4.53,
+    4.35,
+    4.63,
+    4.38
+   ],
+   "text": "",
+   "state": {
+    "sent": [
+     {
+      "to": "Mum",
+      "text": "Home soon",
+      "video": false
+     },
+     {
+      "to": "Priya",
+      "text": "Running late",
+      "video": false
+     },
+     {
+      "to": "Sam",
+      "text": "See you there",
+      "video": false
+     }
+    ]
+   },
+   "trail": [
+    "Click on the \"Mum\" chat entry in the left sidebar to open the conversation with Mum.",
+    "Click on the message input field where it says \"Type a message\" to activate it for typing.",
+    "Type \"Home soon\" in the message input field.",
+    "Click the green send button to send the message \"Home soon\" to Mum.",
+    "Click on the \"Priya\" chat entry in the left sidebar to open the conversation with Priya.",
+    "Click on the message input field where it says \"Type a message\" to activate it for typing.",
+    "Type \"Running late\" in the message input field.",
+    "Click the green send button to send the message \"Running late\" to Priya.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the conversation with Sam.",
+    "Click on the message input field where it says \"Type a message\" to activate it for typing.",
+    "Type \"See you there\" in the message input field.",
+    "Click the green send button to send the message \"See you there\" to Sam.",
+    "Terminate the task with success status as all messages have been sent successfully."
+   ]
+  },
+  {
+   "task": "vegetables",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 13,
+   "seconds": 54.9,
+   "thinking": [
+    2.06,
+    1.31,
+    1.41,
+    1.46,
+    1.53,
+    4.39,
+    4.39,
+    4.29,
+    4.31,
+    4.4,
+    4.69,
+    4.4,
+    4.21
+   ],
+   "text": "",
+   "state": {
+    "Carrots": 1,
+    "Bananas": 1,
+    "Broccoli": 1,
+    "Cheddar": 1,
+    "Potatoes": 1,
+    "Onions": 1,
+    "Lettuce": 1,
+    "Croissant": 1,
+    "Grapes": 1,
+    "Strawberries": 1,
+    "Eggs": 1,
+    "Milk": 1
+   },
+   "trail": [
+    "Click the \"Add\" button under the Carrots item.",
+    "Click the \"Add\" button under the Bananas item.",
+    "Click the \"Add\" button under the Broccoli item.",
+    "Click the \"Add\" button under the Lettuce item.",
+    "Click the \"Add\" button under the Potatoes item.",
+    "Click the \"Add\" button under the Onions item.",
+    "Click the \"Add\" button under the Lettuce item.",
+    "Click the \"Add\" button under the Croissant item.",
+    "Click the \"Add\" button under the Grapes item.",
+    "Click the \"Add\" button under the Strawberries item.",
+    "Click the \"Add\" button under the Eggs item.",
+    "Click the \"Add\" button under the Milk item.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "fruit",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 6,
+   "seconds": 17.5,
+   "thinking": [
+    1.91,
+    1.32,
+    1.43,
+    1.39,
+    1.59,
+    4.31
+   ],
+   "text": "",
+   "state": {
+    "Carrots": 1,
+    "Bananas": 1,
+    "Broccoli": 1,
+    "Grapes": 1,
+    "Strawberries": 1
+   },
+   "trail": [
+    "Click the \"Add\" button for the Carrots item.",
+    "Click the \"Add\" button for the Bananas item.",
+    "Click the \"Add\" button for the Broccoli item.",
+    "Click the \"Add\" button for the Grapes item.",
+    "Click the \"Add\" button for the Strawberries item.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "under1",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 5,
+   "seconds": 11.9,
+   "thinking": [
+    1.92,
+    1.31,
+    1.4,
+    1.5,
+    1.32
+   ],
+   "text": "",
+   "state": {
+    "Carrots": 1,
+    "Onions": 1,
+    "Lettuce": 1,
+    "Milk": 1
+   },
+   "trail": [
+    "Click the \"Add\" button for the item priced at £0.80.",
+    "Click the \"Add\" button for the item priced at £0.70.",
+    "Click the \"Add\" button for the item priced at £0.95.",
+    "Click the \"Add\" button for the item priced at £1.05.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "sequence2",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 11,
+   "seconds": 43.2,
+   "thinking": [
+    1.95,
+    1.1,
+    1.35,
+    1.52,
+    1.29,
+    4.45,
+    4.27,
+    4.33,
+    4.37,
+    4.4,
+    4.66
+   ],
+   "text": "I tried the same thing five times.",
+   "state": [
+    {
+     "n": "Water plants",
+     "d": 0
+    },
+    {
+     "n": "Pay window cleaner",
+     "d": 0
+    },
+    {
+     "n": "Book haircut",
+     "d": 0
+    },
+    {
+     "n": "Pack bag",
+     "d": 0
+    },
+    {
+     "n": "Charge phone",
+     "d": 0
+    }
+   ],
+   "trail": [
+    "Click on the \"Add a task\" input field to begin entering a new task.",
+    "Type \"Pack bag\" in the active input field.",
+    "Click the \"Add\" button to add the \"Pack bag\" task to the list.",
+    "Click on the \"Add a task\" input field to begin entering the next task.",
+    "Type \"Charge phone\" in the active input field.",
+    "Click the \"Add\" button to add the \"Charge phone\" task to the list.",
+    "Click on the checkbox next to \"Book haircut\" to mark it as complete.",
+    "Click on the checkbox next to \"Book haircut\" to mark it as complete.",
+    "Click on the checkbox next to \"Book haircut\" to mark it as complete.",
+    "Click on the checkbox next to \"Book haircut\" to mark it as complete.",
+    "Click on the checkbox next to \"Book haircut\" to mark it as complete."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+as tested: ours 27/29, outside 35/60, middle 1.51s, slowest 10% 1.76s, picture+prompt 592ms, writing 687ms, tokens 1939->53, unreadable 0
+action only: ours 26/29, outside 38/60, middle 1.14s, slowest 10% 1.57s, picture+prompt 638ms, writing 240ms, tokens 1955->18, unreadable 0
+action only, jpeg: ours 26/29, outside 41/60, middle 1.11s, slowest 10% 1.45s, picture+prompt 586ms, writing 218ms, tokens 1955->18, unreadable 0
+action only, 960 wide: ours 26/29, outside 37/60, middle 0.77s, slowest 10% 0.96s, picture+prompt 303ms, writing 203ms, tokens 1545->18, unreadable 0
+action only, 800 wide: ours 26/29, outside 35/60, middle 0.74s, slowest 10% 0.97s, picture+prompt 237ms, writing 206ms, tokens 1385->18, unreadable 0

@@ -1,0 +1,5 @@
+source parts 400 converted 400 targets 200 not in Holo []
+size mismatches []
+{'attn_gate.weight': 24, 'attn_qkv.weight': 24, 'ffn_down.weight': 32, 'ffn_gate.weight': 32, 'ffn_up.weight': 32, 'ssm_out.weight': 24, 'attn_k.weight': 8, 'attn_output.weight': 8, 'attn_q.weight': 8, 'attn_v.weight': 8}
+{'general.architecture': 'qwen35', 'adapter.lora.alpha': 128.0}
+parts checked 200 worst relative difference 6.66946698402171e-06

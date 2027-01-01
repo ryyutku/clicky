@@ -1,0 +1,45 @@
+# Which model does which job. To swap models, change the name here.
+roles:
+  act: gui-owl       # "Do it": clicks and types until the task is finished
+  show: gui-owl      # "Show me": points at something or answers, never clicks
+
+# With 8 GB of graphics memory, keep this on: loading one model unloads the other.
+one_model_at_a_time: true
+
+models:
+  gui-owl:
+    adapter: owl                 # how to talk to it: see ADAPTERS in models.py
+    server: llama_cpp            # we start llama.cpp ourselves
+    program: ../benchmark/tools/llama/llama-server.exe
+    gguf: ../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf
+    mmproj: ../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf
+    port: 8095
+    context: 10240
+    image_width: 1280            # smaller is faster, but small buttons get harder
+    explain: true                # one sentence before each action; false is faster
+    past_screenshots: 4          # earlier screenshots the model can look back at
+    request: {temperature: 0, max_tokens: 512}
+
+  qwen3-vl:
+    adapter: qwen
+    server: openai               # any OpenAI-style server that is already running
+    url: http://127.0.0.1:11434/v1    # Ollama
+    model: qwen3-vl:4b
+    image_width: 1280
+    explain: true
+    past_screenshots: 1
+    request: {temperature: 0, max_tokens: 4096}
+
+agent:
+  max_steps: 25
+  save_screenshots: true         # kept in runs/ on this laptop only
+  # Ask first if the model is about to pay or delete and your task did not mention it.
+  confirm_unrequested: true
+
+buddy:
+  hotkey: ctrl+alt+k             # opens the panel; while it is working, stops it
+  # These two can also be changed from the gear in the panel, which wins over this file.
+  speak: true                    # read replies aloud
+  wake_word: true                # listen for "Clicky"; false keeps the microphone off until you hold ctrl+alt
+  hearing: base.en               # Whisper model that turns speech into text
+  voice: voices/en_US-lessac-medium.onnx

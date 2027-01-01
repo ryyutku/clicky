@@ -1,0 +1,970 @@
+0.00.262.084 I srv  llama_server: initializing ...
+0.00.262.118 I cmn  common_param: common_params_print_info: build 13848 (5f650e985) with Clang 22.1.8 for Windows x86_64
+0.00.262.119 I cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+0.00.262.123 I cmn  common_param: device_info:
+0.00.409.645 I cmn  common_param:   - CUDA0   : NVIDIA GeForce RTX 5050 Laptop GPU (8150 MiB, 7070 MiB free)
+0.00.409.669 I cmn  common_param:   - CPU     : AMD Ryzen 5 220 w/ Radeon 740M Graphics         (15674 MiB, 9081 MiB free)
+0.00.409.782 I cmn  common_param: system_info: n_threads = 6 (n_threads_batch = 6) / 12 | CUDA : ARCHS = 750,800,860,890,900,1030,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.409.942 I srv  init_listene: running without SSL
+0.00.411.036 I srv          init: using 11 threads for HTTP server
+0.00.411.189 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.435.171 I mtmd_model_loader: model name:   GUI Owl 1.5 4B Instruct
+0.00.435.187 I mtmd_model_loader: description:  
+0.00.435.191 I mtmd_model_loader: GGUF version: 3
+0.00.435.195 I mtmd_model_loader: alignment:    32
+0.00.435.195 I mtmd_model_loader: n_tensors:    316
+0.00.435.196 I mtmd_model_loader: n_kv:         27
+0.00.435.197 I 
+0.00.435.203 I mtmd_model_loader: has vision encoder
+0.00.435.241 I srv    load_model: loading model 'C:\Projects\clicky\benchmark\models\GUI-Owl-1.5-4B-Instruct-GGUF\GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf'
+0.00.435.242 I srv    load_model: local path 'C:\Projects\clicky\benchmark\models\GUI-Owl-1.5-4B-Instruct-GGUF\GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf'
+0.00.499.536 I srv    load_model: [mtmd] estimated worst-case memory usage of mmproj is 1227.50 MiB (took 63.63 ms)
+0.00.499.578 I cmn  common_fit_a: fitting params to device memory ...
+0.00.499.579 I cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+0.00.499.615 I common_params_fit_impl: getting device memory data for initial parameters:
+0.00.871.152 I common_memory_breakdown_print: | memory breakdown [MiB]          | total   free    self   model   context   compute    unaccounted |
+0.00.871.166 I common_memory_breakdown_print: |   - CUDA0 (RTX 5050 Laptop GPU) |  8150 = 7070 + (3064 =  2375 +     576 +     113) +       -1984 |
+0.00.871.167 I common_memory_breakdown_print: |   - Host                        |                  358 =   304 +       0 +      54                |
+0.00.939.398 I common_params_fit_impl: projected to use 3064 MiB of device memory vs. 7070 MiB of free device memory
+0.00.939.412 I common_params_fit_impl: will leave 4005 >= 2226 MiB of free device memory, no changes needed
+0.00.939.414 I common_fit_params: successfully fit params to free device memory
+0.00.939.424 I common_fit_params: fitting params to free memory took 0.44 seconds
+0.01.042.635 I llama_model_loader: loaded meta data with 41 key-value pairs and 398 tensors from C:\Projects\clicky\benchmark\models\GUI-Owl-1.5-4B-Instruct-GGUF\GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf (version GGUF V3 (latest))
+0.01.042.699 I llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+0.01.042.705 I llama_model_loader: - kv   0:                       general.architecture str              = qwen3vl
+0.01.042.708 I llama_model_loader: - kv   1:                               general.type str              = model
+0.01.042.710 I llama_model_loader: - kv   2:                     general.sampling.top_k i32              = 40
+0.01.042.720 I llama_model_loader: - kv   3:                     general.sampling.top_p f32              = 0.950000
+0.01.042.724 I llama_model_loader: - kv   4:                      general.sampling.temp f32              = 0.600000
+0.01.042.727 I llama_model_loader: - kv   5:                               general.name str              = GUI Owl 1.5 4B Instruct
+0.01.042.728 I llama_model_loader: - kv   6:                           general.finetune str              = Instruct
+0.01.042.730 I llama_model_loader: - kv   7:                           general.basename str              = GUI-Owl-1.5
+0.01.042.732 I llama_model_loader: - kv   8:                         general.size_label str              = 4B
+0.01.042.733 I llama_model_loader: - kv   9:                            general.license str              = apache-2.0
+0.01.042.735 I llama_model_loader: - kv  10:                        qwen3vl.block_count u32              = 36
+0.01.042.737 I llama_model_loader: - kv  11:                     qwen3vl.context_length u32              = 32768
+0.01.042.739 I llama_model_loader: - kv  12:                   qwen3vl.embedding_length u32              = 2560
+0.01.042.740 I llama_model_loader: - kv  13:                qwen3vl.feed_forward_length u32              = 9728
+0.01.042.741 I llama_model_loader: - kv  14:               qwen3vl.attention.head_count u32              = 32
+0.01.042.743 I llama_model_loader: - kv  15:            qwen3vl.attention.head_count_kv u32              = 8
+0.01.042.748 I llama_model_loader: - kv  16:            qwen3vl.rope.dimension_sections arr[i32,4]       = [24, 20, 20, 0]
+0.01.042.752 I llama_model_loader: - kv  17:                     qwen3vl.rope.freq_base f32              = 5000000.000000
+0.01.042.756 I llama_model_loader: - kv  18:   qwen3vl.attention.layer_norm_rms_epsilon f32              = 0.000001
+0.01.042.758 I llama_model_loader: - kv  19:               qwen3vl.attention.key_length u32              = 128
+0.01.042.759 I llama_model_loader: - kv  20:             qwen3vl.attention.value_length u32              = 128
+0.01.042.761 I llama_model_loader: - kv  21:                 qwen3vl.n_deepstack_layers u32              = 3
+0.01.042.762 I llama_model_loader: - kv  22:                       tokenizer.ggml.model str              = gpt2
+0.01.042.764 I llama_model_loader: - kv  23:                         tokenizer.ggml.pre str              = qwen2
+0.01.042.774 I llama_model_loader: - kv  24:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+0.01.042.781 I llama_model_loader: - kv  25:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+0.01.042.789 I llama_model_loader: - kv  26:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+0.01.042.791 I llama_model_loader: - kv  27:                tokenizer.ggml.eos_token_id u32              = 151645
+0.01.042.793 I llama_model_loader: - kv  28:            tokenizer.ggml.padding_token_id u32              = 151643
+0.01.042.794 I llama_model_loader: - kv  29:                tokenizer.ggml.bos_token_id u32              = 151643
+0.01.042.796 I llama_model_loader: - kv  30:               tokenizer.ggml.add_bos_token bool             = false
+0.01.042.806 I llama_model_loader: - kv  31:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+0.01.042.808 I llama_model_loader: - kv  32:               general.quantization_version u32              = 2
+0.01.042.809 I llama_model_loader: - kv  33:                          general.file_type u32              = 15
+0.01.042.814 I llama_model_loader: - kv  34:                                general.url str              = https://huggingface.co/mradermacher/G...
+0.01.042.815 I llama_model_loader: - kv  35:              mradermacher.quantize_version str              = 2
+0.01.042.817 I llama_model_loader: - kv  36:                  mradermacher.quantized_by str              = mradermacher
+0.01.042.820 I llama_model_loader: - kv  37:                  mradermacher.quantized_at str              = 2026-02-15T08:15:42+01:00
+0.01.042.821 I llama_model_loader: - kv  38:                  mradermacher.quantized_on str              = nico1
+0.01.042.826 I llama_model_loader: - kv  39:                         general.source.url str              = https://huggingface.co/mPLUG/GUI-Owl-...
+0.01.042.828 I llama_model_loader: - kv  40:                  mradermacher.convert_type str              = hf
+0.01.042.829 I llama_model_loader: - type  f32:  145 tensors
+0.01.042.830 I llama_model_loader: - type q4_K:  216 tensors
+0.01.042.831 I llama_model_loader: - type q6_K:   37 tensors
+0.01.042.834 I print_info: file format = GGUF V3 (latest)
+0.01.042.835 I print_info: file type   = Q4_K - Medium
+0.01.042.838 I print_info: file size   = 2.32 GiB (4.95 BPW) 
+0.01.042.909 I llama_prepare_model_devices: using device CUDA0 (NVIDIA GeForce RTX 5050 Laptop GPU) (0000:01:00.0) - 7070 MiB free
+0.01.247.690 I load: 0 unused tokens
+0.01.292.600 I load: printing all EOG tokens:
+0.01.292.612 I load:   - 151643 ('<|endoftext|>')
+0.01.292.613 I load:   - 151645 ('<|im_end|>')
+0.01.292.614 I load:   - 151662 ('<|fim_pad|>')
+0.01.292.615 I load:   - 151663 ('<|repo_name|>')
+0.01.292.616 I load:   - 151664 ('<|file_sep|>')
+0.01.293.001 I load: special tokens cache size = 26
+0.01.325.873 I load: token to piece cache size = 0.9311 MB
+0.01.325.900 I print_info: arch                  = qwen3vl
+0.01.325.901 I print_info: vocab_only            = 0
+0.01.325.906 I print_info: no_alloc              = 0
+0.01.325.906 I print_info: n_ctx_train           = 32768
+0.01.325.908 I print_info: n_embd_inp            = 10240
+0.01.325.908 I print_info: n_embd                = 2560
+0.01.325.909 I print_info: n_embd_out            = 2560
+0.01.325.910 I print_info: n_layer               = 36
+0.01.325.910 I print_info: n_layer_all           = 36
+0.01.325.929 I print_info: n_head                = 32
+0.01.325.932 I print_info: n_head_kv             = 8
+0.01.325.933 I print_info: n_rot                 = 128
+0.01.325.934 I print_info: n_swa                 = 0
+0.01.325.934 I print_info: is_swa_any            = 0
+0.01.325.935 I print_info: non_causal_type       = 0
+0.01.325.936 I print_info: n_embd_head_k         = 128
+0.01.325.936 I print_info: n_embd_head_v         = 128
+0.01.325.939 I print_info: n_gqa                 = 4
+0.01.325.943 I print_info: n_embd_k_gqa          = 1024
+0.01.325.946 I print_info: n_embd_v_gqa          = 1024
+0.01.325.948 I print_info: f_norm_eps            = 0.0e+00
+0.01.325.950 I print_info: f_norm_rms_eps        = 1.0e-06
+0.01.325.950 I print_info: f_clamp_kqv           = 0.0e+00
+0.01.325.951 I print_info: f_max_alibi_bias      = 0.0e+00
+0.01.325.952 I print_info: f_logit_scale         = 0.0e+00
+0.01.325.953 I print_info: f_attn_scale          = 0.0e+00
+0.01.325.954 I print_info: f_attn_value_scale    = 0.0000
+0.01.325.957 I print_info: n_ff                  = 9728
+0.01.325.958 I print_info: n_expert              = 0
+0.01.325.958 I print_info: n_expert_used         = 0
+0.01.325.959 I print_info: n_expert_groups       = 0
+0.01.325.960 I print_info: n_group_used          = 0
+0.01.325.960 I print_info: causal attn           = 1
+0.01.325.961 I print_info: pooling type          = -1
+0.01.325.962 I print_info: rope type             = 40
+0.01.325.963 I print_info: rope scaling          = linear
+0.01.325.964 I print_info: freq_base_train       = 5000000.0
+0.01.325.967 I print_info: freq_scale_train      = 1
+0.01.325.968 I print_info: n_ctx_orig_yarn       = 32768
+0.01.325.969 I print_info: rope_yarn_log_mul     = 0.0000
+0.01.325.970 I print_info: rope_finetuned        = unknown
+0.01.325.971 I print_info: mrope sections        = [24, 20, 20, 0]
+0.01.325.972 I print_info: model type            = 4B
+0.01.325.974 I print_info: model params          = 4.02 B
+0.01.325.975 I print_info: general.name          = GUI Owl 1.5 4B Instruct
+0.01.325.976 I print_info: vocab type            = BPE
+0.01.325.977 I print_info: n_vocab               = 151936
+0.01.325.977 I print_info: n_merges              = 151387
+0.01.325.978 I print_info: BOS token             = 151643 '<|endoftext|>'
+0.01.325.979 I print_info: EOS token             = 151645 '<|im_end|>'
+0.01.325.980 I print_info: EOT token             = 151645 '<|im_end|>'
+0.01.325.980 I print_info: PAD token             = 151643 '<|endoftext|>'
+0.01.325.981 I print_info: LF token              = 198 'Ċ'
+0.01.325.982 I print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+0.01.325.983 I print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+0.01.325.984 I print_info: FIM MID token         = 151660 '<|fim_middle|>'
+0.01.325.985 I print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+0.01.325.985 I print_info: FIM REP token         = 151663 '<|repo_name|>'
+0.01.325.986 I print_info: FIM SEP token         = 151664 '<|file_sep|>'
+0.01.325.987 I print_info: EOG token             = 151643 '<|endoftext|>'
+0.01.325.988 I print_info: EOG token             = 151645 '<|im_end|>'
+0.01.325.990 I print_info: EOG token             = 151662 '<|fim_pad|>'
+0.01.325.991 I print_info: EOG token             = 151663 '<|repo_name|>'
+0.01.325.992 I print_info: EOG token             = 151664 '<|file_sep|>'
+0.01.325.993 I print_info: max token length      = 256
+0.01.326.033 I load_tensors: loading model tensors, this can take a while... (load_mode = mmap)
+0.01.632.958 I load_tensors: offloading output layer to GPU
+0.01.632.971 I load_tensors: offloading 35 repeating layers to GPU
+0.01.632.973 I load_tensors: offloaded 37/37 layers to GPU
+0.01.632.983 I load_tensors:   CPU_Mapped model buffer size =   304.28 MiB
+0.01.632.985 I load_tensors:        CUDA0 model buffer size =  2375.91 MiB
+0.03.363.341 I cmn  common_init_: added <|endoftext|> logit bias = -inf
+0.03.363.361 I cmn  common_init_: added <|im_end|> logit bias = -inf
+0.03.363.364 I cmn  common_init_: added <|fim_pad|> logit bias = -inf
+0.03.363.365 I cmn  common_init_: added <|repo_name|> logit bias = -inf
+0.03.363.367 I cmn  common_init_: added <|file_sep|> logit bias = -inf
+0.03.363.539 I llama_context: constructing llama_context
+0.03.363.564 I llama_context: n_seq_max             = 1
+0.03.363.565 I llama_context: n_ctx                 = 4096
+0.03.363.566 I llama_context: n_ctx_seq             = 4096
+0.03.363.567 I llama_context: n_batch               = 2048
+0.03.363.568 I llama_context: n_ubatch              = 512
+0.03.363.569 I llama_context: causal_attn           = 1
+0.03.363.571 I llama_context: flash_attn            = auto
+0.03.363.572 I llama_context: kv_unified            = false
+0.03.363.577 I llama_context: freq_base             = 5000000.0
+0.03.363.580 I llama_context: freq_scale            = 1
+0.03.363.581 I llama_context: n_rs_seq              = 0
+0.03.363.582 I llama_context: rs_replay             = false
+0.03.363.583 I llama_context: n_outputs_max         = 1
+0.03.363.583 I llama_context: n_outputs_max_per_seq = 1
+0.03.363.585 I llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+0.03.364.628 I llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+0.03.390.433 I llama_kv_cache:      CUDA0 KV buffer size =   576.00 MiB
+0.03.390.499 I llama_kv_cache: size =  576.00 MiB (  4096 cells,  36 layers,  1/1 seqs), K (f16):  288.00 MiB, V (f16):  288.00 MiB
+0.03.390.530 I llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+0.03.390.532 I llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+0.03.390.568 I sched_reserve: reserving ...
+0.03.394.341 I resolve_fused_ops: Flash Attention enabled
+0.03.394.354 I resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+0.03.395.776 I resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+0.03.397.459 I resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+0.03.398.972 I resolve_fused_ops: fused DeepSeek V4 HC post enabled
+0.03.424.277 I sched_reserve:      CUDA0 compute buffer size =   126.90 MiB
+0.03.424.292 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.03.424.300 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.03.424.306 I sched_reserve: reserve took 33.63 ms, sched copies = 1
+0.03.424.642 I cmn          init: llama threadpool init, n_threads = 6
+0.03.424.768 I cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+0.03.586.868 I mtmd_model_loader: model name:   GUI Owl 1.5 4B Instruct
+0.03.586.880 I mtmd_model_loader: description:  
+0.03.586.881 I mtmd_model_loader: GGUF version: 3
+0.03.586.883 I mtmd_model_loader: alignment:    32
+0.03.586.884 I mtmd_model_loader: n_tensors:    316
+0.03.586.885 I mtmd_model_loader: n_kv:         27
+0.03.586.885 I 
+0.03.586.890 I mtmd_model_loader: has vision encoder
+0.03.588.805 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+0.03.588.814 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+0.03.588.815 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+
+0.03.588.816 I load_hparams: projector:          qwen3vl_merger
+0.03.588.817 I load_hparams: n_embd:             1024
+0.03.588.818 I load_hparams: n_head:             16
+0.03.588.818 I load_hparams: n_ff:               4096
+0.03.588.819 I load_hparams: n_layer:            24
+0.03.588.820 I load_hparams: ffn_op:             gelu
+0.03.588.820 I load_hparams: projection_dim:     2560
+0.03.588.821 I 
+--- vision hparams ---
+0.03.588.822 I load_hparams: image_size:         768
+0.03.588.861 I load_hparams: patch_size:         16
+0.03.588.866 I load_hparams: has_llava_proj:     0
+0.03.588.867 I load_hparams: minicpmv_version:   0
+0.03.588.868 I load_hparams: n_merge:            2
+0.03.588.869 I load_hparams: n_wa_pattern: 0
+0.03.588.870 I load_hparams: image_min_pixels:   8192
+0.03.588.872 I load_hparams: image_max_pixels:   2166784
+0.03.588.873 W load_hparams: image max tokens is capped to 2116 by default, the model supports up to 4096
+0.03.588.874 W load_hparams: use --image-max-tokens to raise it, this needs more memory
+0.03.588.875 I 
+0.03.588.881 I load_hparams: model size:         797.43 MiB
+0.03.588.883 I load_hparams: metadata size:      0.11 MiB
+0.05.026.862 I mtmd_backends: using CUDA0 backend
+0.05.035.820 I get_dummy_batch: warmup with image size = 1472 x 1472
+0.05.046.611 I reserve_compute_meta: graph splits = 1, nodes = 766
+0.05.046.917 I warmup: flash attention is enabled
+0.05.049.600 I mtmd_context:      CUDA0 compute buffer size =   322.49 MiB
+0.05.049.636 I mtmd_context:        CPU compute buffer size =    24.93 MiB
+0.05.051.539 I reserve_output:      CUDA0 output buffer size =    82.66 MiB
+0.05.051.559 I srv    load_model: loaded multimodal model, 'C:\Projects\clicky\benchmark\models\GUI-Owl-1.5-4B-Instruct-GGUF\GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf'
+0.05.081.285 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+0.05.081.334 I spec common_specu: no implementations specified for speculative decoding
+0.05.081.341 I srv    load_model: prompt sharing between slots is disabled: single slot
+0.05.081.350 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+0.05.081.441 I srv    load_model: prompt cache is disabled - use `--cache-ram N` to enable it
+0.05.081.443 I srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+0.05.081.444 I srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+0.05.081.523 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.05.095.555 I srv          init: init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+'
+0.05.095.916 I srv          init: init: chat template, thinking = 0
+0.05.095.987 I srv          init: preserve_reasoning kwarg: not supported by template
+0.05.096.153 I srv  server_run_i: model loaded
+0.05.096.426 I srv  server_on_li: listening on http://localhost:8126
+0.05.096.543 I srv  update_slots: all slots are idle
+0.05.210.571 I srv  server_strea: conv_id= (empty=1)
+0.05.237.235 I slot       select: id  0 | task -1 |  - skipping, slot is empty
+0.05.237.249 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.05.237.485 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.05.237.529 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.05.237.534 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.05.237.567 I slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.05.237.587 I slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+0.05.288.412 I slot   operator(): id  0 | task 0 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.05.288.448 I slot encode_mtmd_: id  0 | task 0 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.05.527.481 I decoding image batch 1/1, n_tokens_batch = 510
+0.05.532.308 I sched_reserve: reserving ...
+0.05.540.622 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.05.540.641 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.05.540.646 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.05.540.649 I sched_reserve: reserve took 8.29 ms, sched copies = 1
+0.05.591.389 I image decoded (batch 1/1) in 64 ms
+0.05.704.781 I slot init_sampler: id  0 | task 0 | init sampler, took 0.02 ms, tokens: text = 52, total = 562
+0.05.704.912 I sched_reserve: reserving ...
+0.05.710.435 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.05.710.446 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.05.710.451 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.05.710.453 I sched_reserve: reserve took 5.50 ms, sched copies = 1
+0.05.886.232 I slot print_timing: id  0 | task 0 | prompt eval time =     501.37 ms /   562 tokens (    0.89 ms per token,  1120.93 tokens per second)
+0.05.886.257 I slot print_timing: id  0 | task 0 |        eval time =     147.28 ms /    12 tokens (   13.39 ms per token,    74.69 tokens per second)
+0.05.886.259 I slot print_timing: id  0 | task 0 |       total time =     648.65 ms /   574 tokens
+0.05.886.260 I slot print_timing: id  0 | task 0 |    graphs reused =         11
+0.05.886.262 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.05.886.314 I slot      release: id  0 | task 0 | stop processing: n_tokens = 573, truncated = 0
+0.05.886.330 I srv  update_slots: all slots are idle
+0.05.932.252 I srv  server_strea: conv_id= (empty=1)
+0.05.940.340 I slot       select: id  0 | task -1 |  - checking sim = 0.075 (22/292) > 0.100
+0.05.940.350 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 573, t_last = 5627651
+0.05.940.445 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.05.940.467 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.05.940.470 I slot launch_slot_: id  0 | task 14 | processing task, is_child = 0
+0.05.940.539 I slot   operator(): id  0 | task 14 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 292
+0.05.940.580 I slot   operator(): id  0 | task 14 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.05.940.726 I slot encode_mtmd_: id  0 | task 14 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.05.989.330 I decoding image batch 1/1, n_tokens_batch = 240
+0.06.009.382 I image decoded (batch 1/1) in 20 ms
+0.06.062.700 I slot init_sampler: id  0 | task 14 | init sampler, took 0.02 ms, tokens: text = 52, total = 292
+0.06.062.797 I sched_reserve: reserving ...
+0.06.068.354 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.06.068.368 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.06.068.377 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.06.068.380 I sched_reserve: reserve took 5.55 ms, sched copies = 1
+0.06.209.240 I slot print_timing: id  0 | task 14 | prompt eval time =     153.74 ms /   270 tokens (    0.57 ms per token,  1756.27 tokens per second)
+0.06.209.258 I slot print_timing: id  0 | task 14 |        eval time =     114.95 ms /    11 tokens (   11.50 ms per token,    86.99 tokens per second)
+0.06.209.260 I slot print_timing: id  0 | task 14 |       total time =     268.69 ms /   281 tokens
+0.06.209.262 I slot print_timing: id  0 | task 14 |    graphs reused =         20
+0.06.209.263 I slot print_timing: id  0 | task 14 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.06.209.296 I slot      release: id  0 | task 14 | stop processing: n_tokens = 302, truncated = 0
+0.06.209.799 I srv  update_slots: all slots are idle
+0.06.236.979 I srv  server_strea: conv_id= (empty=1)
+0.06.245.664 I slot       select: id  0 | task -1 |  - checking sim = 0.075 (22/292) > 0.100
+0.06.245.678 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 302, t_last = 5950633
+0.06.245.784 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.06.245.806 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.06.245.810 I slot launch_slot_: id  0 | task 26 | processing task, is_child = 0
+0.06.245.820 I slot   operator(): id  0 | task 26 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 292
+0.06.245.828 I slot   operator(): id  0 | task 26 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.06.245.908 I slot encode_mtmd_: id  0 | task 26 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.06.288.868 I decoding image batch 1/1, n_tokens_batch = 240
+0.06.309.635 I image decoded (batch 1/1) in 20 ms
+0.06.365.765 I slot init_sampler: id  0 | task 26 | init sampler, took 0.01 ms, tokens: text = 52, total = 292
+0.06.365.842 I sched_reserve: reserving ...
+0.06.371.414 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.06.371.424 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.06.371.428 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.06.371.431 I sched_reserve: reserve took 5.57 ms, sched copies = 1
+0.06.543.244 I slot print_timing: id  0 | task 26 | prompt eval time =     154.74 ms /   270 tokens (    0.57 ms per token,  1744.87 tokens per second)
+0.06.543.268 I slot print_timing: id  0 | task 26 |        eval time =     142.66 ms /    13 tokens (   11.89 ms per token,    84.12 tokens per second)
+0.06.543.271 I slot print_timing: id  0 | task 26 |       total time =     297.40 ms /   283 tokens
+0.06.543.274 I slot print_timing: id  0 | task 26 |    graphs reused =         31
+0.06.543.277 I slot print_timing: id  0 | task 26 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.06.543.337 I slot      release: id  0 | task 26 | stop processing: n_tokens = 304, truncated = 0
+0.06.543.695 I srv  update_slots: all slots are idle
+0.06.601.926 I srv  server_strea: conv_id= (empty=1)
+0.06.611.789 I slot       select: id  0 | task -1 |  - checking sim = 0.075 (22/292) > 0.100
+0.06.611.802 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 304, t_last = 6284674
+0.06.612.009 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.06.612.042 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.06.612.047 I slot launch_slot_: id  0 | task 40 | processing task, is_child = 0
+0.06.612.061 I slot   operator(): id  0 | task 40 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 292
+0.06.612.071 I slot   operator(): id  0 | task 40 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.06.612.282 I slot encode_mtmd_: id  0 | task 40 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.06.649.576 I decoding image batch 1/1, n_tokens_batch = 240
+0.06.656.437 I image decoded (batch 1/1) in 7 ms
+0.06.720.393 I slot init_sampler: id  0 | task 40 | init sampler, took 0.02 ms, tokens: text = 52, total = 292
+0.06.720.499 I sched_reserve: reserving ...
+0.06.727.010 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.06.727.026 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.06.727.030 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.06.727.032 I sched_reserve: reserve took 6.50 ms, sched copies = 1
+0.06.874.030 I slot print_timing: id  0 | task 40 | prompt eval time =     138.39 ms /   270 tokens (    0.51 ms per token,  1950.99 tokens per second)
+0.06.874.044 I slot print_timing: id  0 | task 40 |        eval time =     123.56 ms /    12 tokens (   11.23 ms per token,    89.02 tokens per second)
+0.06.874.046 I slot print_timing: id  0 | task 40 |       total time =     261.95 ms /   282 tokens
+0.06.874.047 I slot print_timing: id  0 | task 40 |    graphs reused =         41
+0.06.874.049 I slot print_timing: id  0 | task 40 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.06.874.082 I slot      release: id  0 | task 40 | stop processing: n_tokens = 303, truncated = 0
+0.06.874.278 I srv  update_slots: all slots are idle
+0.06.915.249 I srv  server_strea: conv_id= (empty=1)
+0.06.923.657 I slot       select: id  0 | task -1 |  - checking sim = 0.075 (22/292) > 0.100
+0.06.923.667 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 303, t_last = 6615419
+0.06.923.761 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.06.923.783 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.06.923.786 I slot launch_slot_: id  0 | task 53 | processing task, is_child = 0
+0.06.923.798 I slot   operator(): id  0 | task 53 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 292
+0.06.923.806 I slot   operator(): id  0 | task 53 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.06.923.885 I slot encode_mtmd_: id  0 | task 53 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.06.960.114 I decoding image batch 1/1, n_tokens_batch = 240
+0.06.967.205 I image decoded (batch 1/1) in 7 ms
+0.07.029.856 I slot init_sampler: id  0 | task 53 | init sampler, took 0.01 ms, tokens: text = 52, total = 292
+0.07.029.943 I sched_reserve: reserving ...
+0.07.035.209 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.07.035.220 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.07.035.227 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.07.035.230 I sched_reserve: reserve took 5.26 ms, sched copies = 1
+0.07.184.963 I slot print_timing: id  0 | task 53 | prompt eval time =     136.46 ms /   270 tokens (    0.51 ms per token,  1978.57 tokens per second)
+0.07.184.977 I slot print_timing: id  0 | task 53 |        eval time =     124.69 ms /    12 tokens (   11.34 ms per token,    88.22 tokens per second)
+0.07.184.979 I slot print_timing: id  0 | task 53 |       total time =     261.15 ms /   282 tokens
+0.07.184.981 I slot print_timing: id  0 | task 53 |    graphs reused =         51
+0.07.184.982 I slot print_timing: id  0 | task 53 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.07.185.015 I slot      release: id  0 | task 53 | stop processing: n_tokens = 303, truncated = 0
+0.07.185.223 I srv  update_slots: all slots are idle
+0.07.226.602 I srv  server_strea: conv_id= (empty=1)
+0.07.235.841 I slot       select: id  0 | task -1 |  - checking sim = 0.075 (22/292) > 0.100
+0.07.235.853 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 303, t_last = 6926352
+0.07.235.946 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.07.235.963 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.07.235.966 I slot launch_slot_: id  0 | task 66 | processing task, is_child = 0
+0.07.235.977 I slot   operator(): id  0 | task 66 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 292
+0.07.235.985 I slot   operator(): id  0 | task 66 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.07.236.064 I slot encode_mtmd_: id  0 | task 66 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.07.272.618 I decoding image batch 1/1, n_tokens_batch = 240
+0.07.279.201 I image decoded (batch 1/1) in 7 ms
+0.07.342.173 I slot init_sampler: id  0 | task 66 | init sampler, took 0.01 ms, tokens: text = 52, total = 292
+0.07.342.248 I sched_reserve: reserving ...
+0.07.347.611 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.07.347.623 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.07.347.628 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.07.347.630 I sched_reserve: reserve took 5.36 ms, sched copies = 1
+0.07.661.611 I slot print_timing: id  0 | task 66 | prompt eval time =     136.45 ms /   270 tokens (    0.51 ms per token,  1978.79 tokens per second)
+0.07.661.627 I slot print_timing: id  0 | task 66 |        eval time =     289.17 ms /    27 tokens (   11.12 ms per token,    89.91 tokens per second)
+0.07.661.630 I slot print_timing: id  0 | task 66 |       total time =     425.61 ms /   297 tokens
+0.07.661.631 I slot print_timing: id  0 | task 66 |    graphs reused =         76
+0.07.661.633 I slot print_timing: id  0 | task 66 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.07.661.672 I slot      release: id  0 | task 66 | stop processing: n_tokens = 318, truncated = 0
+0.07.661.919 I srv  update_slots: all slots are idle
+0.07.712.192 I srv  server_strea: conv_id= (empty=1)
+0.07.719.382 I slot       select: id  0 | task -1 |  - checking sim = 0.075 (22/292) > 0.100
+0.07.719.394 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 318, t_last = 7403009
+0.07.719.495 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.07.719.516 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.07.719.521 I slot launch_slot_: id  0 | task 94 | processing task, is_child = 0
+0.07.719.531 I slot   operator(): id  0 | task 94 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 292
+0.07.719.541 I slot   operator(): id  0 | task 94 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.07.719.686 I slot encode_mtmd_: id  0 | task 94 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.07.757.331 I decoding image batch 1/1, n_tokens_batch = 240
+0.07.763.923 I image decoded (batch 1/1) in 7 ms
+0.07.826.907 I slot init_sampler: id  0 | task 94 | init sampler, took 0.02 ms, tokens: text = 52, total = 292
+0.07.827.004 I sched_reserve: reserving ...
+0.07.832.881 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.07.832.896 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.07.832.901 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.07.832.903 I sched_reserve: reserve took 5.88 ms, sched copies = 1
+0.07.983.599 I slot print_timing: id  0 | task 94 | prompt eval time =     138.29 ms /   270 tokens (    0.51 ms per token,  1952.48 tokens per second)
+0.07.983.613 I slot print_timing: id  0 | task 94 |        eval time =     125.77 ms /    11 tokens (   12.58 ms per token,    79.51 tokens per second)
+0.07.983.615 I slot print_timing: id  0 | task 94 |       total time =     264.05 ms /   281 tokens
+0.07.983.616 I slot print_timing: id  0 | task 94 |    graphs reused =         85
+0.07.983.617 I slot print_timing: id  0 | task 94 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.07.983.647 I slot      release: id  0 | task 94 | stop processing: n_tokens = 302, truncated = 0
+0.07.983.873 I srv  update_slots: all slots are idle
+0.08.014.441 I srv  server_strea: conv_id= (empty=1)
+0.08.022.180 I slot       select: id  0 | task -1 |  - checking sim = 0.075 (22/292) > 0.100
+0.08.022.198 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 302, t_last = 7724983
+0.08.022.284 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.08.022.305 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.08.022.309 I slot launch_slot_: id  0 | task 106 | processing task, is_child = 0
+0.08.022.319 I slot   operator(): id  0 | task 106 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 292
+0.08.022.326 I slot   operator(): id  0 | task 106 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.08.022.405 I slot encode_mtmd_: id  0 | task 106 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.08.059.708 I decoding image batch 1/1, n_tokens_batch = 240
+0.08.066.844 I image decoded (batch 1/1) in 7 ms
+0.08.130.583 I slot init_sampler: id  0 | task 106 | init sampler, took 0.01 ms, tokens: text = 52, total = 292
+0.08.130.658 I sched_reserve: reserving ...
+0.08.136.146 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.08.136.159 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.08.136.163 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.08.136.165 I sched_reserve: reserve took 5.49 ms, sched copies = 1
+0.08.402.111 I slot print_timing: id  0 | task 106 | prompt eval time =     143.47 ms /   270 tokens (    0.53 ms per token,  1881.94 tokens per second)
+0.08.402.128 I slot print_timing: id  0 | task 106 |        eval time =     236.30 ms /    21 tokens (   11.82 ms per token,    84.64 tokens per second)
+0.08.402.130 I slot print_timing: id  0 | task 106 |       total time =     379.77 ms /   291 tokens
+0.08.402.132 I slot print_timing: id  0 | task 106 |    graphs reused =        104
+0.08.402.133 I slot print_timing: id  0 | task 106 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.08.402.181 I slot      release: id  0 | task 106 | stop processing: n_tokens = 312, truncated = 0
+0.08.402.407 I srv  update_slots: all slots are idle
+0.08.441.737 I srv  server_strea: conv_id= (empty=1)
+0.08.450.804 I slot       select: id  0 | task -1 |  - checking sim = 0.075 (22/292) > 0.100
+0.08.450.820 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 312, t_last = 8143518
+0.08.450.989 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.08.451.023 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.08.451.029 I slot launch_slot_: id  0 | task 128 | processing task, is_child = 0
+0.08.451.044 I slot   operator(): id  0 | task 128 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 292
+0.08.451.055 I slot   operator(): id  0 | task 128 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.08.451.184 I slot encode_mtmd_: id  0 | task 128 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.08.491.002 I decoding image batch 1/1, n_tokens_batch = 240
+0.08.497.753 I image decoded (batch 1/1) in 7 ms
+0.08.561.077 I slot init_sampler: id  0 | task 128 | init sampler, took 0.01 ms, tokens: text = 52, total = 292
+0.08.561.154 I sched_reserve: reserving ...
+0.08.568.116 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.08.568.131 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.08.568.136 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.08.568.138 I sched_reserve: reserve took 6.96 ms, sched copies = 1
+0.08.725.041 I slot print_timing: id  0 | task 128 | prompt eval time =     148.06 ms /   270 tokens (    0.55 ms per token,  1823.52 tokens per second)
+0.08.725.055 I slot print_timing: id  0 | task 128 |        eval time =     125.92 ms /    12 tokens (   11.45 ms per token,    87.36 tokens per second)
+0.08.725.058 I slot print_timing: id  0 | task 128 |       total time =     273.98 ms /   282 tokens
+0.08.725.059 I slot print_timing: id  0 | task 128 |    graphs reused =        114
+0.08.725.061 I slot print_timing: id  0 | task 128 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.08.725.093 I slot      release: id  0 | task 128 | stop processing: n_tokens = 303, truncated = 0
+0.08.725.333 I srv  update_slots: all slots are idle
+0.09.111.680 I srv  server_strea: conv_id= (empty=1)
+0.09.130.781 I slot       select: id  0 | task -1 |  - checking sim = 0.039 (22/562) > 0.100
+0.09.130.795 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 303, t_last = 8466430
+0.09.130.921 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.09.130.943 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.09.130.947 I slot launch_slot_: id  0 | task 141 | processing task, is_child = 0
+0.09.130.958 I slot   operator(): id  0 | task 141 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.09.130.965 I slot   operator(): id  0 | task 141 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.09.131.044 I slot encode_mtmd_: id  0 | task 141 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.09.228.497 I decoding image batch 1/1, n_tokens_batch = 510
+0.09.252.280 I image decoded (batch 1/1) in 24 ms
+0.09.366.518 I slot init_sampler: id  0 | task 141 | init sampler, took 0.01 ms, tokens: text = 52, total = 562
+0.09.366.595 I sched_reserve: reserving ...
+0.09.372.724 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.09.372.737 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.09.372.742 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.09.372.744 I sched_reserve: reserve took 6.13 ms, sched copies = 1
+0.09.555.104 I slot print_timing: id  0 | task 141 | prompt eval time =     272.15 ms /   540 tokens (    0.50 ms per token,  1984.21 tokens per second)
+0.09.555.125 I slot print_timing: id  0 | task 141 |        eval time =     151.98 ms /    14 tokens (   11.69 ms per token,    85.54 tokens per second)
+0.09.555.127 I slot print_timing: id  0 | task 141 |       total time =     424.12 ms /   554 tokens
+0.09.555.129 I slot print_timing: id  0 | task 141 |    graphs reused =        126
+0.09.555.131 I slot print_timing: id  0 | task 141 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.09.555.180 I slot      release: id  0 | task 141 | stop processing: n_tokens = 575, truncated = 0
+0.09.555.467 I srv  update_slots: all slots are idle
+0.09.614.134 I srv  server_strea: conv_id= (empty=1)
+0.09.631.426 I slot       select: id  0 | task -1 |  - checking sim = 0.039 (22/562) > 0.100
+0.09.631.443 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 575, t_last = 9296517
+0.09.631.653 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.09.631.688 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.09.631.692 I slot launch_slot_: id  0 | task 156 | processing task, is_child = 0
+0.09.631.709 I slot   operator(): id  0 | task 156 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.09.631.722 I slot   operator(): id  0 | task 156 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.09.631.896 I slot encode_mtmd_: id  0 | task 156 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.09.733.238 I decoding image batch 1/1, n_tokens_batch = 510
+0.09.753.706 I image decoded (batch 1/1) in 21 ms
+0.09.875.386 I slot init_sampler: id  0 | task 156 | init sampler, took 0.01 ms, tokens: text = 52, total = 562
+0.09.875.464 I sched_reserve: reserving ...
+0.09.882.436 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.09.882.452 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.09.882.457 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.09.882.459 I sched_reserve: reserve took 6.97 ms, sched copies = 1
+0.10.034.755 I slot print_timing: id  0 | task 156 | prompt eval time =     275.44 ms /   540 tokens (    0.51 ms per token,  1960.46 tokens per second)
+0.10.034.768 I slot print_timing: id  0 | task 156 |        eval time =     127.59 ms /    12 tokens (   11.60 ms per token,    86.21 tokens per second)
+0.10.034.770 I slot print_timing: id  0 | task 156 |       total time =     403.03 ms /   552 tokens
+0.10.034.772 I slot print_timing: id  0 | task 156 |    graphs reused =        136
+0.10.034.773 I slot print_timing: id  0 | task 156 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.10.034.804 I slot      release: id  0 | task 156 | stop processing: n_tokens = 573, truncated = 0
+0.10.035.209 I srv  update_slots: all slots are idle
+0.10.069.545 I srv  server_strea: conv_id= (empty=1)
+0.10.088.218 I slot       select: id  0 | task -1 |  - checking sim = 0.039 (22/562) > 0.100
+0.10.088.240 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 573, t_last = 9776140
+0.10.088.376 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.10.088.409 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.10.088.420 I slot launch_slot_: id  0 | task 169 | processing task, is_child = 0
+0.10.088.437 I slot   operator(): id  0 | task 169 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.10.088.447 I slot   operator(): id  0 | task 169 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.10.088.699 I slot encode_mtmd_: id  0 | task 169 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.10.191.681 I decoding image batch 1/1, n_tokens_batch = 510
+0.10.201.750 I image decoded (batch 1/1) in 10 ms
+0.10.328.774 I slot init_sampler: id  0 | task 169 | init sampler, took 0.01 ms, tokens: text = 52, total = 562
+0.10.328.855 I sched_reserve: reserving ...
+0.10.334.860 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.10.334.875 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.10.334.880 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.10.334.882 I sched_reserve: reserve took 6.00 ms, sched copies = 1
+0.10.692.865 I slot print_timing: id  0 | task 169 | prompt eval time =     277.44 ms /   540 tokens (    0.51 ms per token,  1946.35 tokens per second)
+0.10.692.880 I slot print_timing: id  0 | task 169 |        eval time =     326.97 ms /    25 tokens (   13.62 ms per token,    73.40 tokens per second)
+0.10.692.882 I slot print_timing: id  0 | task 169 |       total time =     604.41 ms /   565 tokens
+0.10.692.883 I slot print_timing: id  0 | task 169 |    graphs reused =        159
+0.10.692.885 I slot print_timing: id  0 | task 169 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.10.692.919 I slot      release: id  0 | task 169 | stop processing: n_tokens = 586, truncated = 0
+0.10.693.357 I srv  update_slots: all slots are idle
+0.10.728.920 I srv  server_strea: conv_id= (empty=1)
+0.10.747.622 I slot       select: id  0 | task -1 |  - checking sim = 0.039 (22/562) > 0.100
+0.10.747.637 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 586, t_last = 10434256
+0.10.747.786 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.10.747.811 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.10.747.821 I slot launch_slot_: id  0 | task 195 | processing task, is_child = 0
+0.10.747.836 I slot   operator(): id  0 | task 195 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.10.747.846 I slot   operator(): id  0 | task 195 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.10.748.036 I slot encode_mtmd_: id  0 | task 195 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.10.843.783 I decoding image batch 1/1, n_tokens_batch = 510
+0.10.852.848 I image decoded (batch 1/1) in 9 ms
+0.10.981.070 I slot init_sampler: id  0 | task 195 | init sampler, took 0.02 ms, tokens: text = 52, total = 562
+0.10.981.230 I sched_reserve: reserving ...
+0.10.987.970 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.10.987.982 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.10.988.025 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.10.988.033 I sched_reserve: reserve took 6.75 ms, sched copies = 1
+0.11.143.026 I slot print_timing: id  0 | task 195 | prompt eval time =     267.62 ms /   540 tokens (    0.50 ms per token,  2017.77 tokens per second)
+0.11.143.041 I slot print_timing: id  0 | task 195 |        eval time =     127.56 ms /    12 tokens (   11.60 ms per token,    86.24 tokens per second)
+0.11.143.043 I slot print_timing: id  0 | task 195 |       total time =     395.18 ms /   552 tokens
+0.11.143.045 I slot print_timing: id  0 | task 195 |    graphs reused =        169
+0.11.143.046 I slot print_timing: id  0 | task 195 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.11.143.078 I slot      release: id  0 | task 195 | stop processing: n_tokens = 573, truncated = 0
+0.11.143.500 I srv  update_slots: all slots are idle
+0.11.185.017 I srv  server_strea: conv_id= (empty=1)
+0.11.206.404 I slot       select: id  0 | task -1 |  - checking sim = 0.039 (22/562) > 0.100
+0.11.206.412 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 573, t_last = 10884414
+0.11.206.526 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.11.206.543 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.11.206.546 I slot launch_slot_: id  0 | task 208 | processing task, is_child = 0
+0.11.206.558 I slot   operator(): id  0 | task 208 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.11.206.566 I slot   operator(): id  0 | task 208 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.11.206.695 I slot encode_mtmd_: id  0 | task 208 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.11.304.547 I decoding image batch 1/1, n_tokens_batch = 510
+0.11.315.212 I image decoded (batch 1/1) in 11 ms
+0.11.442.313 I slot init_sampler: id  0 | task 208 | init sampler, took 0.01 ms, tokens: text = 52, total = 562
+0.11.442.412 I sched_reserve: reserving ...
+0.11.449.861 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.11.449.872 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.11.449.877 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.11.449.879 I sched_reserve: reserve took 7.44 ms, sched copies = 1
+0.11.612.509 I slot print_timing: id  0 | task 208 | prompt eval time =     272.55 ms /   540 tokens (    0.50 ms per token,  1981.29 tokens per second)
+0.11.612.522 I slot print_timing: id  0 | task 208 |        eval time =     133.39 ms /    12 tokens (   12.13 ms per token,    82.47 tokens per second)
+0.11.612.525 I slot print_timing: id  0 | task 208 |       total time =     405.94 ms /   552 tokens
+0.11.612.526 I slot print_timing: id  0 | task 208 |    graphs reused =        179
+0.11.612.528 I slot print_timing: id  0 | task 208 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.11.612.561 I slot      release: id  0 | task 208 | stop processing: n_tokens = 573, truncated = 0
+0.11.613.131 I srv  update_slots: all slots are idle
+0.11.647.896 I srv  server_strea: conv_id= (empty=1)
+0.11.667.485 I slot       select: id  0 | task -1 |  - checking sim = 0.039 (22/562) > 0.100
+0.11.667.502 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 573, t_last = 11353898
+0.11.667.622 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.11.667.642 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.11.667.647 I slot launch_slot_: id  0 | task 221 | processing task, is_child = 0
+0.11.667.661 I slot   operator(): id  0 | task 221 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.11.667.670 I slot   operator(): id  0 | task 221 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.11.667.855 I slot encode_mtmd_: id  0 | task 221 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.11.761.781 I decoding image batch 1/1, n_tokens_batch = 510
+0.11.770.389 I image decoded (batch 1/1) in 8 ms
+0.11.899.424 I slot init_sampler: id  0 | task 221 | init sampler, took 0.01 ms, tokens: text = 52, total = 562
+0.11.899.519 I sched_reserve: reserving ...
+0.11.905.149 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.11.905.161 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.11.905.165 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.11.905.168 I sched_reserve: reserve took 5.62 ms, sched copies = 1
+0.12.165.916 I slot print_timing: id  0 | task 221 | prompt eval time =     267.53 ms /   540 tokens (    0.50 ms per token,  2018.47 tokens per second)
+0.12.165.932 I slot print_timing: id  0 | task 221 |        eval time =     230.70 ms /    21 tokens (   11.54 ms per token,    86.69 tokens per second)
+0.12.165.935 I slot print_timing: id  0 | task 221 |       total time =     498.23 ms /   561 tokens
+0.12.165.937 I slot print_timing: id  0 | task 221 |    graphs reused =        198
+0.12.165.939 I slot print_timing: id  0 | task 221 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.12.165.985 I slot      release: id  0 | task 221 | stop processing: n_tokens = 582, truncated = 0
+0.12.166.464 I srv  update_slots: all slots are idle
+0.12.224.425 I srv  server_strea: conv_id= (empty=1)
+0.12.243.110 I slot       select: id  0 | task -1 |  - checking sim = 0.039 (22/562) > 0.100
+0.12.243.121 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 582, t_last = 11907321
+0.12.243.246 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.12.243.269 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.12.243.272 I slot launch_slot_: id  0 | task 243 | processing task, is_child = 0
+0.12.243.286 I slot   operator(): id  0 | task 243 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.12.243.295 I slot   operator(): id  0 | task 243 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.12.243.494 I slot encode_mtmd_: id  0 | task 243 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.12.336.921 I decoding image batch 1/1, n_tokens_batch = 510
+0.12.346.886 I image decoded (batch 1/1) in 10 ms
+0.12.473.136 I slot init_sampler: id  0 | task 243 | init sampler, took 0.02 ms, tokens: text = 52, total = 562
+0.12.473.215 I sched_reserve: reserving ...
+0.12.478.917 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.12.478.930 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.12.478.935 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.12.478.937 I sched_reserve: reserve took 5.70 ms, sched copies = 1
+0.12.742.151 I slot print_timing: id  0 | task 243 | prompt eval time =     265.07 ms /   540 tokens (    0.49 ms per token,  2037.16 tokens per second)
+0.12.742.220 I slot print_timing: id  0 | task 243 |        eval time =     233.74 ms /    21 tokens (   11.69 ms per token,    85.57 tokens per second)
+0.12.742.231 I slot print_timing: id  0 | task 243 |       total time =     498.81 ms /   561 tokens
+0.12.742.238 I slot print_timing: id  0 | task 243 |    graphs reused =        217
+0.12.742.245 I slot print_timing: id  0 | task 243 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.12.742.436 I slot      release: id  0 | task 243 | stop processing: n_tokens = 582, truncated = 0
+0.12.743.624 I srv  update_slots: all slots are idle
+0.12.803.083 I srv  server_strea: conv_id= (empty=1)
+0.12.825.850 I slot       select: id  0 | task -1 |  - checking sim = 0.039 (22/562) > 0.100
+0.12.825.859 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 582, t_last = 12483773
+0.12.825.966 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.12.825.987 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.12.825.991 I slot launch_slot_: id  0 | task 265 | processing task, is_child = 0
+0.12.826.000 I slot   operator(): id  0 | task 265 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 562
+0.12.826.008 I slot   operator(): id  0 | task 265 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.12.826.182 I slot encode_mtmd_: id  0 | task 265 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.12.923.341 I decoding image batch 1/1, n_tokens_batch = 510
+0.12.934.052 I image decoded (batch 1/1) in 11 ms
+0.13.060.534 I slot init_sampler: id  0 | task 265 | init sampler, took 0.02 ms, tokens: text = 52, total = 562
+0.13.060.664 I sched_reserve: reserving ...
+0.13.066.553 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.13.066.576 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.13.066.582 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.13.066.585 I sched_reserve: reserve took 5.89 ms, sched copies = 1
+0.13.207.727 I slot print_timing: id  0 | task 265 | prompt eval time =     264.96 ms /   540 tokens (    0.49 ms per token,  2038.01 tokens per second)
+0.13.207.742 I slot print_timing: id  0 | task 265 |        eval time =     116.75 ms /    11 tokens (   11.68 ms per token,    85.65 tokens per second)
+0.13.207.745 I slot print_timing: id  0 | task 265 |       total time =     381.71 ms /   551 tokens
+0.13.207.747 I slot print_timing: id  0 | task 265 |    graphs reused =        226
+0.13.207.749 I slot print_timing: id  0 | task 265 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.13.207.786 I slot      release: id  0 | task 265 | stop processing: n_tokens = 572, truncated = 0
+0.13.208.303 I srv  update_slots: all slots are idle
+0.13.574.254 I srv  server_strea: conv_id= (empty=1)
+0.13.600.637 I slot       select: id  0 | task -1 |  - checking sim = 0.023 (22/972) > 0.100
+0.13.600.652 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 572, t_last = 12949123
+0.13.600.912 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.13.600.946 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.13.600.962 I slot launch_slot_: id  0 | task 277 | processing task, is_child = 0
+0.13.600.988 I slot   operator(): id  0 | task 277 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 972
+0.13.601.007 I slot   operator(): id  0 | task 277 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.13.601.748 I slot encode_mtmd_: id  0 | task 277 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.13.836.518 I decoding image batch 1/1, n_tokens_batch = 920
+0.13.989.812 I image decoded (batch 1/1) in 154 ms
+0.14.101.708 I slot init_sampler: id  0 | task 277 | init sampler, took 0.02 ms, tokens: text = 52, total = 972
+0.14.101.810 I sched_reserve: reserving ...
+0.14.108.025 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.14.108.038 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.14.108.043 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.14.108.045 I sched_reserve: reserve took 6.20 ms, sched copies = 1
+0.14.328.690 I slot print_timing: id  0 | task 277 | prompt eval time =     532.75 ms /   950 tokens (    0.56 ms per token,  1783.19 tokens per second)
+0.14.328.706 I slot print_timing: id  0 | task 277 |        eval time =     194.93 ms /    17 tokens (   12.18 ms per token,    82.08 tokens per second)
+0.14.328.708 I slot print_timing: id  0 | task 277 |       total time =     727.68 ms /   967 tokens
+0.14.328.710 I slot print_timing: id  0 | task 277 |    graphs reused =        241
+0.14.328.712 I slot print_timing: id  0 | task 277 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.14.328.760 I slot      release: id  0 | task 277 | stop processing: n_tokens = 988, truncated = 0
+0.14.329.603 I srv  update_slots: all slots are idle
+0.14.372.724 I srv  server_strea: conv_id= (empty=1)
+0.14.405.325 I slot       select: id  0 | task -1 |  - checking sim = 0.023 (22/972) > 0.100
+0.14.405.346 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 988, t_last = 14070097
+0.14.405.605 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.14.405.635 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.14.405.639 I slot launch_slot_: id  0 | task 295 | processing task, is_child = 0
+0.14.405.655 I slot   operator(): id  0 | task 295 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 972
+0.14.405.665 I slot   operator(): id  0 | task 295 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.14.405.919 I slot encode_mtmd_: id  0 | task 295 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.14.630.667 I decoding image batch 1/1, n_tokens_batch = 920
+0.14.786.982 I image decoded (batch 1/1) in 156 ms
+0.14.897.112 I slot init_sampler: id  0 | task 295 | init sampler, took 0.02 ms, tokens: text = 52, total = 972
+0.14.897.233 I sched_reserve: reserving ...
+0.14.904.668 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.14.904.683 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.14.904.688 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.14.904.690 I sched_reserve: reserve took 7.42 ms, sched copies = 1
+0.15.239.852 I slot print_timing: id  0 | task 295 | prompt eval time =     526.82 ms /   950 tokens (    0.55 ms per token,  1803.27 tokens per second)
+0.15.239.868 I slot print_timing: id  0 | task 295 |        eval time =     307.36 ms /    25 tokens (   12.81 ms per token,    78.08 tokens per second)
+0.15.239.871 I slot print_timing: id  0 | task 295 |       total time =     834.18 ms /   975 tokens
+0.15.239.872 I slot print_timing: id  0 | task 295 |    graphs reused =        264
+0.15.239.874 I slot print_timing: id  0 | task 295 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.15.239.907 I slot      release: id  0 | task 295 | stop processing: n_tokens = 996, truncated = 0
+0.15.240.635 I srv  update_slots: all slots are idle
+0.15.254.490 I srv  server_strea: conv_id= (empty=1)
+0.15.280.663 I slot       select: id  0 | task -1 |  - checking sim = 0.023 (22/972) > 0.100
+0.15.280.702 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 996, t_last = 14981243
+0.15.281.076 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.15.281.124 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.15.281.136 I slot launch_slot_: id  0 | task 321 | processing task, is_child = 0
+0.15.281.171 I slot   operator(): id  0 | task 321 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 972
+0.15.281.185 I slot   operator(): id  0 | task 321 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.15.281.640 I slot encode_mtmd_: id  0 | task 321 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.15.500.290 I decoding image batch 1/1, n_tokens_batch = 920
+0.15.658.922 I image decoded (batch 1/1) in 159 ms
+0.15.770.456 I slot init_sampler: id  0 | task 321 | init sampler, took 0.02 ms, tokens: text = 52, total = 972
+0.15.770.581 I sched_reserve: reserving ...
+0.15.776.668 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.15.776.686 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.15.776.693 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.15.776.696 I sched_reserve: reserve took 6.08 ms, sched copies = 1
+0.16.079.839 I slot print_timing: id  0 | task 321 | prompt eval time =     519.07 ms /   950 tokens (    0.55 ms per token,  1830.19 tokens per second)
+0.16.079.855 I slot print_timing: id  0 | task 321 |        eval time =     279.58 ms /    25 tokens (   11.65 ms per token,    85.84 tokens per second)
+0.16.079.857 I slot print_timing: id  0 | task 321 |       total time =     798.65 ms /   975 tokens
+0.16.079.858 I slot print_timing: id  0 | task 321 |    graphs reused =        287
+0.16.079.860 I slot print_timing: id  0 | task 321 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.16.079.895 I slot      release: id  0 | task 321 | stop processing: n_tokens = 996, truncated = 0
+0.16.080.776 I srv  update_slots: all slots are idle
+0.16.095.010 I srv  server_strea: conv_id= (empty=1)
+0.16.121.803 I slot       select: id  0 | task -1 |  - checking sim = 0.023 (22/972) > 0.100
+0.16.121.817 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 996, t_last = 15821232
+0.16.121.996 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.16.122.026 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.16.122.032 I slot launch_slot_: id  0 | task 347 | processing task, is_child = 0
+0.16.122.047 I slot   operator(): id  0 | task 347 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 972
+0.16.122.057 I slot   operator(): id  0 | task 347 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.16.122.296 I slot encode_mtmd_: id  0 | task 347 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.16.337.134 I decoding image batch 1/1, n_tokens_batch = 920
+0.16.501.323 I image decoded (batch 1/1) in 164 ms
+0.16.606.307 I slot init_sampler: id  0 | task 347 | init sampler, took 0.01 ms, tokens: text = 52, total = 972
+0.16.606.384 I sched_reserve: reserving ...
+0.16.611.993 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.16.612.007 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.16.612.013 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.16.612.015 I sched_reserve: reserve took 5.61 ms, sched copies = 1
+0.16.769.976 I slot print_timing: id  0 | task 347 | prompt eval time =     517.39 ms /   950 tokens (    0.54 ms per token,  1836.14 tokens per second)
+0.16.769.992 I slot print_timing: id  0 | task 347 |        eval time =     130.52 ms /    11 tokens (   13.05 ms per token,    76.61 tokens per second)
+0.16.769.995 I slot print_timing: id  0 | task 347 |       total time =     647.91 ms /   961 tokens
+0.16.769.997 I slot print_timing: id  0 | task 347 |    graphs reused =        296
+0.16.769.998 I slot print_timing: id  0 | task 347 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.16.770.048 I slot      release: id  0 | task 347 | stop processing: n_tokens = 982, truncated = 0
+0.16.770.939 I srv  update_slots: all slots are idle
+0.16.787.136 I srv  server_strea: conv_id= (empty=1)
+0.16.816.621 I slot       select: id  0 | task -1 |  - checking sim = 0.023 (22/972) > 0.100
+0.16.816.637 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 982, t_last = 16511385
+0.16.816.792 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.16.816.825 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.16.816.830 I slot launch_slot_: id  0 | task 359 | processing task, is_child = 0
+0.16.816.845 I slot   operator(): id  0 | task 359 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 972
+0.16.816.855 I slot   operator(): id  0 | task 359 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.16.817.134 I slot encode_mtmd_: id  0 | task 359 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.17.041.375 I decoding image batch 1/1, n_tokens_batch = 920
+0.17.204.609 I image decoded (batch 1/1) in 163 ms
+0.17.315.082 I slot init_sampler: id  0 | task 359 | init sampler, took 0.02 ms, tokens: text = 52, total = 972
+0.17.315.205 I sched_reserve: reserving ...
+0.17.321.910 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.17.321.925 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.17.321.930 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.17.321.933 I sched_reserve: reserve took 6.69 ms, sched copies = 1
+0.17.637.874 I slot print_timing: id  0 | task 359 | prompt eval time =     536.24 ms /   950 tokens (    0.56 ms per token,  1771.60 tokens per second)
+0.17.637.891 I slot print_timing: id  0 | task 359 |        eval time =     284.77 ms /    23 tokens (   12.94 ms per token,    77.25 tokens per second)
+0.17.637.893 I slot print_timing: id  0 | task 359 |       total time =     821.01 ms /   973 tokens
+0.17.637.895 I slot print_timing: id  0 | task 359 |    graphs reused =        317
+0.17.637.896 I slot print_timing: id  0 | task 359 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.17.637.930 I slot      release: id  0 | task 359 | stop processing: n_tokens = 994, truncated = 0
+0.17.638.546 I srv  update_slots: all slots are idle
+0.17.654.511 I srv  server_strea: conv_id= (empty=1)
+0.17.677.871 I slot       select: id  0 | task -1 |  - checking sim = 0.023 (22/972) > 0.100
+0.17.677.898 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 994, t_last = 17379267
+0.17.678.041 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.17.678.070 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.17.678.075 I slot launch_slot_: id  0 | task 383 | processing task, is_child = 0
+0.17.678.088 I slot   operator(): id  0 | task 383 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 972
+0.17.678.097 I slot   operator(): id  0 | task 383 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.17.678.451 I slot encode_mtmd_: id  0 | task 383 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.17.898.552 I decoding image batch 1/1, n_tokens_batch = 920
+0.18.055.759 I image decoded (batch 1/1) in 158 ms
+0.18.161.174 I slot init_sampler: id  0 | task 383 | init sampler, took 0.01 ms, tokens: text = 52, total = 972
+0.18.161.251 I sched_reserve: reserving ...
+0.18.166.682 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.18.166.696 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.18.166.701 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.18.166.704 I sched_reserve: reserve took 5.43 ms, sched copies = 1
+0.18.434.007 I slot print_timing: id  0 | task 383 | prompt eval time =     515.60 ms /   950 tokens (    0.54 ms per token,  1842.53 tokens per second)
+0.18.434.023 I slot print_timing: id  0 | task 383 |        eval time =     240.31 ms /    21 tokens (   12.02 ms per token,    83.23 tokens per second)
+0.18.434.025 I slot print_timing: id  0 | task 383 |       total time =     755.91 ms /   971 tokens
+0.18.434.027 I slot print_timing: id  0 | task 383 |    graphs reused =        336
+0.18.434.028 I slot print_timing: id  0 | task 383 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.18.434.059 I slot      release: id  0 | task 383 | stop processing: n_tokens = 992, truncated = 0
+0.18.434.704 I srv  update_slots: all slots are idle
+0.18.449.548 I srv  server_strea: conv_id= (empty=1)
+0.18.477.604 I slot       select: id  0 | task -1 |  - checking sim = 0.023 (22/972) > 0.100
+0.18.477.676 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 992, t_last = 18175396
+0.18.478.010 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.18.478.094 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.18.478.171 I slot launch_slot_: id  0 | task 405 | processing task, is_child = 0
+0.18.478.193 I slot   operator(): id  0 | task 405 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 972
+0.18.478.204 I slot   operator(): id  0 | task 405 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.18.478.839 I slot encode_mtmd_: id  0 | task 405 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.18.695.360 I decoding image batch 1/1, n_tokens_batch = 920
+0.18.856.648 I image decoded (batch 1/1) in 161 ms
+0.18.960.459 I slot init_sampler: id  0 | task 405 | init sampler, took 0.02 ms, tokens: text = 52, total = 972
+0.18.960.542 I sched_reserve: reserving ...
+0.18.967.574 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.18.967.586 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.18.967.591 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.18.967.593 I sched_reserve: reserve took 7.03 ms, sched copies = 1
+0.19.246.222 I slot print_timing: id  0 | task 405 | prompt eval time =     514.17 ms /   950 tokens (    0.54 ms per token,  1847.64 tokens per second)
+0.19.246.243 I slot print_timing: id  0 | task 405 |        eval time =     253.84 ms /    21 tokens (   12.69 ms per token,    78.79 tokens per second)
+0.19.246.246 I slot print_timing: id  0 | task 405 |       total time =     768.01 ms /   971 tokens
+0.19.246.248 I slot print_timing: id  0 | task 405 |    graphs reused =        355
+0.19.246.250 I slot print_timing: id  0 | task 405 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.19.246.312 I slot      release: id  0 | task 405 | stop processing: n_tokens = 992, truncated = 0
+0.19.247.416 I srv  update_slots: all slots are idle
+0.19.285.156 I srv  server_strea: conv_id= (empty=1)
+0.19.316.277 I slot       select: id  0 | task -1 |  - checking sim = 0.023 (22/972) > 0.100
+0.19.316.294 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 992, t_last = 18987649
+0.19.316.623 I slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> greedy 
+0.19.316.667 I slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.19.316.672 I slot launch_slot_: id  0 | task 427 | processing task, is_child = 0
+0.19.316.697 I slot   operator(): id  0 | task 427 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 972
+0.19.316.718 I slot   operator(): id  0 | task 427 | cached n_tokens = 22, memory_seq_rm [22, end)
+0.19.317.091 I slot encode_mtmd_: id  0 | task 427 | encoding mtmd batch from idx = 22, n_chunks = 1
+0.19.544.036 I decoding image batch 1/1, n_tokens_batch = 920
+0.19.708.245 I image decoded (batch 1/1) in 164 ms
+0.19.825.525 I slot init_sampler: id  0 | task 427 | init sampler, took 0.02 ms, tokens: text = 52, total = 972
+0.19.825.630 I sched_reserve: reserving ...
+0.19.833.577 I sched_reserve:      CUDA0 compute buffer size =   137.02 MiB
+0.19.833.594 I sched_reserve:  CUDA_Host compute buffer size =   114.02 MiB
+0.19.833.601 I sched_reserve: graph: nodes = 1278, splits = 2, input objects = 4, input tensors = 9
+0.19.833.605 I sched_reserve: reserve took 7.95 ms, sched copies = 1
+0.19.989.680 I slot print_timing: id  0 | task 427 | prompt eval time =     543.40 ms /   950 tokens (    0.57 ms per token,  1748.25 tokens per second)
+0.19.989.705 I slot print_timing: id  0 | task 427 |        eval time =     129.55 ms /    11 tokens (   12.95 ms per token,    77.19 tokens per second)
+0.19.989.708 I slot print_timing: id  0 | task 427 |       total time =     672.94 ms /   961 tokens
+0.19.989.712 I slot print_timing: id  0 | task 427 |    graphs reused =        364
+0.19.989.714 I slot print_timing: id  0 | task 427 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.19.989.832 I slot      release: id  0 | task 427 | stop processing: n_tokens = 982, truncated = 0
+0.19.991.277 I srv  update_slots: all slots are idle

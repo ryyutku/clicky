@@ -1,0 +1,39 @@
+{
+ "model": "tuk",
+ "name": "tuk-cua-4B",
+ "load_seconds": 10.3,
+ "vram_before": 153,
+ "vram_peak": 5119,
+ "vram_used": 4966,
+ "command": [
+  "llama-server.exe",
+  "-m",
+  "Holo-3.1-4B.Q4_K_M.gguf",
+  "--mmproj",
+  "Holo-3.1-4B.mmproj-f16.gguf",
+  "-ngl",
+  "99",
+  "-c",
+  "16384",
+  "-np",
+  "1",
+  "--jinja",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "8091",
+  "--lora",
+  "tuk-cua-4B-lora-f16.gguf"
+ ],
+ "request": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 4096,
+  "tool_choice": "required",
+  "chat_template_kwargs": {
+   "enable_thinking": true
+  }
+ },
+ "finished": "2026-12-31T10:57:54"
+}

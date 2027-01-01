@@ -1,0 +1,10 @@
+flash 30/180 ok=10
+flash 60/180 ok=22
+flash 90/180 ok=33
+flash 120/180 ok=42
+flash 150/180 ok=42
+flash 180/180 ok=42
+{"model": "flash", "name": "FlashCUA-Qwen3.5-4B", "load_seconds": 11.6, "vram_before": 182, "vram_peak": 4591, "vram_used": 4409, "command": ["llama-server.exe", "-m", "FlashCUA-Qwen3.5-4B-Q4_K_M.gguf", "--mmproj", "mmproj-FlashCUA-Qwen3.5-4B-F16.gguf", "-ngl", "99", "-c", "16384", "-np", "1", "--jinja", "--host", "127.0.0.1", "--port", "8091"], "request": {"temperature": 0, "max_tokens": 512, "stop": ["\u00bb"], "chat_template_kwargs": {"enable_thinking": false}}, "finished": "2026-12-31T18:13:19"}
+GUI-Owl-1.5-4B 61.1
+tuk-cua-4B 58.3
+FlashCUA-Qwen3.5-4B 37.7

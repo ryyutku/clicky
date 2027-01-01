@@ -1,0 +1,21 @@
+{
+ "model": "q25",
+ "name": "Qwen2.5-VL-3B (yours)",
+ "load_seconds": 4.9,
+ "vram_before": 158,
+ "vram_peak": 4930,
+ "vram_used": 4772,
+ "command": [
+  "ollama",
+  "qwen2.5vl:3b",
+  "100% on GPU",
+  "fb90415cde1e"
+ ],
+ "request": {
+  "options": {
+   "temperature": 0,
+   "num_predict": 512
+  }
+ },
+ "finished": "2026-12-31T19:02:46"
+}

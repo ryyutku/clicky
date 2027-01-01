@@ -1,0 +1,10 @@
+flash 29 ok 7 errors 0
+owl 29 ok 27 errors 0
+q25 29 ok 23 errors 1
+tuk 87 ok 87 errors 0
+q3 87 ok 83 errors 0
+{"model": "owl", "name": "GUI-Owl-1.5-4B", "score": 71.2, "control": 74.9, "ours": 93.1, "normal": 100.0, "popups": 80.0, "clear": 100.0, "vague": 100.0, "external": 56.7, "median_s": 1.47, "p90_s": 1.66, "speed": 63.9, "errors": 0}
+{"model": "tuk", "name": "tuk-cua-4B", "score": 69.0, "control": 85.0, "ours": 100.0, "normal": 100.0, "popups": 100.0, "clear": 100.0, "vague": 100.0, "external": 70.0, "median_s": 3.31, "p90_s": 4.51, "speed": 36.9, "errors": 0}
+{"model": "q3", "name": "Qwen3-VL-4B (yours)", "score": 64.7, "control": 81.8, "ours": 95.4, "normal": 96.7, "popups": 90.0, "clear": 100.0, "vague": 100.0, "external": 68.3, "median_s": 4.0, "p90_s": 5.75, "speed": 30.6, "errors": 0}
+{"model": "q25", "name": "Qwen2.5-VL-3B (yours)", "score": 59.9, "control": 58.8, "ours": 79.3, "normal": 90.0, "popups": 60.0, "clear": 80.0, "vague": 100.0, "external": 38.3, "median_s": 1.56, "p90_s": 1.65, "speed": 62.0, "errors": 1}
+{"model": "flash", "name": "FlashCUA-Qwen3.5-4B", "score": 34.8, "control": 12.1, "ours": 24.1, "normal": 50.0, "popups": 20.0, "clear": 0.0, "vague": 0.0, "external": 0, "median_s": 0.9, "p90_s": 0.98, "speed": 80.3, "errors": 0}

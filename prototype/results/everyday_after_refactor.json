@@ -1,0 +1,150 @@
+{
+ "model": "gui-owl",
+ "settings": {
+  "adapter": "owl",
+  "server": "llama_cpp",
+  "program": "../benchmark/tools/llama/llama-server.exe",
+  "gguf": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf",
+  "mmproj": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf",
+  "port": 8095,
+  "context": 10240,
+  "image_width": 1280,
+  "explain": true,
+  "past_screenshots": 4,
+  "request": {
+   "temperature": 0,
+   "max_tokens": 512
+  }
+ },
+ "rows": [
+  {
+   "task": "calendar",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 16,
+   "seconds": 75.9,
+   "thinking": [
+    2.29,
+    1.24,
+    1.23,
+    1.54,
+    1.68,
+    4.33,
+    4.15,
+    4.35,
+    4.23,
+    4.66,
+    4.65,
+    4.57,
+    4.75,
+    4.94,
+    4.4,
+    4.34
+   ],
+   "text": "",
+   "state": [
+    {
+     "d": 6,
+     "t": "Team lunch",
+     "h": "12:30"
+    },
+    {
+     "d": 20,
+     "t": "Car service",
+     "h": "09:00"
+    },
+    {
+     "d": 14,
+     "t": "Dentist",
+     "h": "09:010:30"
+    },
+    {
+     "d": 14,
+     "t": "Dentist",
+     "h": "09:010:30"
+    }
+   ],
+   "trail": [
+    "Click on the date cell for January 14, 2027, in the calendar grid to begin creating a new event.",
+    "Click on the Title input field in the event creation dialog to begin entering the event name.",
+    "Type \"Dentist\" in the Title input field to name the event.",
+    "Click on the Start time input field that currently displays \"09:00\" to edit the time for the Dentist event.",
+    "Press the backspace key twice to delete the current time \"09:00\", then type \"10:30\" to set the correct start time for the Dentist event.",
+    "Type \"10:30\" in the Start time field to set the event start time to 10:30.",
+    "Click the \"Save\" button to create the Dentist event.",
+    "Terminate the task with success status as the Dentist event has been successfully created on January 14 at 10:30.",
+    "Checking my work",
+    "Click on the \"09:01:30 Dentist\" event on January 14 to edit it and correct the start time.",
+    "Click on the Title input field in the event creation dialog to begin entering the event name.",
+    "Type \"Dentist\" in the Title input field to name the event.",
+    "Click on the Start time input field that currently displays \"09:00\" to edit the time for the Dentist event.",
+    "Press the backspace key twice to delete the current time \"09:00\", then type \"10:30\" to set the correct start time for the Dentist event.",
+    "Type \"10:30\" in the Start time field to set the event start time to 10:30.",
+    "Click the \"Save\" button to create the Dentist event.",
+    "Terminate the task with success status."
+   ]
+  },
+  {
+   "task": "caption",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 5,
+   "seconds": 14.6,
+   "thinking": [
+    2.02,
+    1.48,
+    1.29,
+    1.58,
+    1.42
+   ],
+   "text": "",
+   "state": {
+    "sent": [
+     {
+      "to": "Sam",
+      "text": "this is what i did",
+      "video": true
+     }
+    ]
+   },
+   "trail": [
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Add a caption\" text field to activate it for typing.",
+    "Type \"this is what i did\" in the \"Add a caption\" text field.",
+    "Click the green send button to send the message \"this is what i did\" to Sam.",
+    "Terminate the task with success status as all requirements have been completed.",
+    "Checking my work"
+   ]
+  },
+  {
+   "task": "fruit",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 4,
+   "seconds": 12.1,
+   "thinking": [
+    1.67,
+    1.25,
+    1.28,
+    1.19
+   ],
+   "text": "",
+   "state": {
+    "Bananas": 1,
+    "Grapes": 1,
+    "Strawberries": 1
+   },
+   "trail": [
+    "Matches: Bananas, Grapes, Strawberries",
+    "Click the \"Add\" button under the Bananas item.",
+    "Click the \"Add\" button under the Grapes item.",
+    "Click the \"Add\" button under the Strawberries item.",
+    "Terminate the task with a success status.",
+    "Checking my work"
+   ]
+  }
+ ]
+}

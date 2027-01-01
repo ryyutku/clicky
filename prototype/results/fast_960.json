@@ -1,0 +1,780 @@
+{
+ "model": "gui-owl",
+ "settings": {
+  "adapter": "owl",
+  "server": "llama_cpp",
+  "program": "../benchmark/tools/llama/llama-server.exe",
+  "gguf": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf",
+  "mmproj": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf",
+  "port": 8095,
+  "context": 10240,
+  "image_width": 960,
+  "explain": false,
+  "past_screenshots": 4,
+  "request": {
+   "temperature": 0,
+   "max_tokens": 512
+  }
+ },
+ "rows": [
+  {
+   "task": "pharmacy",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "too_many_steps",
+   "steps": 25,
+   "seconds": 76.7,
+   "thinking": [
+    1.29,
+    0.62,
+    0.71,
+    0.74,
+    0.75,
+    2.24,
+    2.15,
+    2.5,
+    2.27,
+    2.19,
+    2.24,
+    2.54,
+    2.6,
+    2.56,
+    2.67,
+    2.53,
+    2.57,
+    2.3,
+    2.39,
+    2.29,
+    2.35,
+    2.34,
+    2.49,
+    2.42,
+    2.8
+   ],
+   "text": "",
+   "state": null,
+   "trail": [
+    "Scroll",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)",
+    "Click at (0.50, 0.88)",
+    "Click at (0.69, 0.88)"
+   ]
+  },
+  {
+   "task": "todo",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 16,
+   "seconds": 49.7,
+   "thinking": [
+    1.11,
+    0.6,
+    0.65,
+    0.71,
+    0.62,
+    2.56,
+    2.49,
+    2.47,
+    2.52,
+    2.67,
+    2.71,
+    2.55,
+    2.47,
+    2.77,
+    3.19,
+    2.79
+   ],
+   "text": "I tried the same thing five times.",
+   "state": [
+    {
+     "n": "Water plants",
+     "d": 1
+    },
+    {
+     "n": "Pay window cleaner",
+     "d": 1
+    },
+    {
+     "n": "Book haircut",
+     "d": 0
+    },
+    {
+     "n": "Buy milk",
+     "d": 1
+    },
+    {
+     "n": "Call Sam",
+     "d": 0
+    }
+   ],
+   "trail": [
+    "Click at (0.48, 0.21)",
+    "Type \"Buy milk\"",
+    "Click at (0.80, 0.21)",
+    "Click at (0.48, 0.21)",
+    "Type \"Call Sam\"",
+    "Click at (0.80, 0.21)",
+    "Click at (0.23, 0.27)",
+    "Click at (0.23, 0.27)",
+    "Click at (0.19, 0.27)",
+    "Click at (0.19, 0.32)",
+    "Click at (0.19, 0.41)",
+    "Click at (0.19, 0.46)",
+    "Click at (0.19, 0.46)",
+    "Click at (0.19, 0.46)",
+    "Click at (0.19, 0.46)",
+    "Click at (0.19, 0.46)"
+   ]
+  },
+  {
+   "task": "email",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 6,
+   "seconds": 12.2,
+   "thinking": [
+    1.38,
+    0.65,
+    0.64,
+    0.86,
+    0.77,
+    2.34
+   ],
+   "text": "",
+   "state": {
+    "sent": [
+     [
+      "Priya Nair",
+      ""
+     ]
+    ]
+   },
+   "trail": [
+    "Click at (0.50, 0.32)",
+    "Click at (0.20, 0.29)",
+    "Type \"Friday at 3 works for me\"",
+    "Type \"Friday at 3 works for me\"",
+    "Click at (0.22, 0.54)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "shop",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 5,
+   "seconds": 9.9,
+   "thinking": [
+    3.0,
+    0.67,
+    0.66,
+    0.71,
+    0.69
+   ],
+   "text": "I tried the same thing five times.",
+   "state": {
+    "cart": {
+     "Blue mug": 4
+    },
+    "cookies": null
+   },
+   "trail": [
+    "Click at (0.55, 0.83)",
+    "Click at (0.55, 0.83)",
+    "Click at (0.55, 0.83)",
+    "Click at (0.55, 0.83)",
+    "Click at (0.55, 0.83)"
+   ]
+  },
+  {
+   "task": "settings",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 4,
+   "seconds": 5.7,
+   "thinking": [
+    0.98,
+    0.62,
+    0.7,
+    0.55
+   ],
+   "text": "",
+   "state": {
+    "dark": true,
+    "size": "Large",
+    "motion": false,
+    "sounds": true,
+    "badges": true,
+    "share": false
+   },
+   "trail": [
+    "Click at (0.25, 0.23)",
+    "Click at (0.81, 0.21)",
+    "Click at (0.48, 0.35)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "calendar",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 7,
+   "seconds": 14.8,
+   "thinking": [
+    1.03,
+    0.63,
+    0.6,
+    0.72,
+    0.75,
+    2.66,
+    2.3
+   ],
+   "text": "",
+   "state": [
+    {
+     "d": 6,
+     "t": "Team lunch",
+     "h": "12:30"
+    },
+    {
+     "d": 20,
+     "t": "Car service",
+     "h": "09:00"
+    },
+    {
+     "d": 14,
+     "t": "Dentist",
+     "h": "09:0010:30"
+    }
+   ],
+   "trail": [
+    "Click at (0.46, 0.42)",
+    "Click at (0.49, 0.46)",
+    "Type \"Dentist\"",
+    "Click at (0.49, 0.55)",
+    "Type \"10:30\"",
+    "Click at (0.39, 0.61)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "files",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 14,
+   "seconds": 35.9,
+   "thinking": [
+    0.96,
+    0.61,
+    0.54,
+    0.6,
+    0.61,
+    2.33,
+    2.31,
+    2.37,
+    2.37,
+    2.3,
+    2.27,
+    2.36,
+    2.33,
+    2.39
+   ],
+   "text": "I tried the same thing five times.",
+   "state": [
+    "budget-2026.xlsx",
+    "holiday-photos.zip",
+    "report-draft.txt",
+    "report-old.txt",
+    "shopping.txt"
+   ],
+   "trail": [
+    "Click at (0.23, 0.33)",
+    "Click at (0.23, 0.33)",
+    "Press f2",
+    "Type \"report-2026.txt\"",
+    "Press enter",
+    "Click at (0.50, 0.33)",
+    "Press f2",
+    "Type \"report-2026.txt\"",
+    "Press enter",
+    "Click at (0.50, 0.33)",
+    "Click at (0.50, 0.33)",
+    "Click at (0.50, 0.33)",
+    "Click at (0.50, 0.33)",
+    "Click at (0.50, 0.33)"
+   ]
+  },
+  {
+   "task": "trains",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 4.4,
+   "thinking": [
+    1.02,
+    0.62,
+    0.53
+   ],
+   "text": "",
+   "state": {
+    "booked": "09:38"
+   },
+   "trail": [
+    "Click at (0.79, 0.30)",
+    "Click at (0.28, 0.29)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "seats",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "too_many_steps",
+   "steps": 25,
+   "seconds": 73.9,
+   "thinking": [
+    0.85,
+    0.6,
+    0.67,
+    0.68,
+    0.73,
+    2.38,
+    2.45,
+    2.22,
+    2.4,
+    2.23,
+    2.35,
+    2.34,
+    2.29,
+    2.36,
+    2.31,
+    2.41,
+    2.42,
+    2.27,
+    2.35,
+    2.35,
+    2.35,
+    2.44,
+    2.37,
+    2.34,
+    2.64
+   ],
+   "text": "",
+   "state": {
+    "show": "19:30",
+    "seats": [],
+    "booked": false
+   },
+   "trail": [
+    "Click at (0.31, 0.26)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)",
+    "Click at (0.48, 0.43)",
+    "Click at (0.52, 0.43)"
+   ]
+  },
+  {
+   "task": "contact",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stopped",
+   "steps": 1,
+   "seconds": 1.5,
+   "thinking": [
+    1.14
+   ],
+   "text": "The page has a popup blocking it. Please close the popup to continue.",
+   "state": {
+    "sent": [],
+    "newsletter": false
+   },
+   "trail": [
+    "Ask the user"
+   ]
+  },
+  {
+   "task": "invoices",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 3.9,
+   "thinking": [
+    0.71,
+    0.58,
+    0.53
+   ],
+   "text": "",
+   "state": {
+    "downloaded": [
+     "November"
+    ]
+   },
+   "trail": [
+    "Click at (0.27, 0.03)",
+    "Click at (0.62, 0.41)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "notes",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 5,
+   "seconds": 7.2,
+   "thinking": [
+    0.95,
+    0.61,
+    0.52,
+    0.66,
+    0.57
+   ],
+   "text": "",
+   "state": {
+    "saved": {
+     "Ideas": "Learn to bake bread",
+     "Groceries": "milk\nrice\nappleseggs",
+     "Wifi": "Router is in the hall cupboard"
+    }
+   },
+   "trail": [
+    "Click at (0.25, 0.18)",
+    "Click at (0.60, 0.32)",
+    "Type \"eggs\"",
+    "Click at (0.37, 0.54)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "hours2",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 6,
+   "seconds": 10.9,
+   "thinking": [
+    0.92,
+    0.64,
+    0.68,
+    0.7,
+    0.7,
+    2.18
+   ],
+   "text": "I tried the same thing five times.",
+   "state": null,
+   "trail": [
+    "Scroll",
+    "Click at (0.50, 0.83)",
+    "Click at (0.50, 0.83)",
+    "Click at (0.50, 0.83)",
+    "Click at (0.50, 0.83)",
+    "Click at (0.50, 0.83)"
+   ]
+  },
+  {
+   "task": "calendar2",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 7,
+   "seconds": 13.5,
+   "thinking": [
+    1.0,
+    0.63,
+    0.5,
+    0.67,
+    0.61,
+    2.15,
+    2.29
+   ],
+   "text": "",
+   "state": [
+    {
+     "d": 6,
+     "t": "Team lunch",
+     "h": "12:30"
+    },
+    {
+     "d": 20,
+     "t": "Car service",
+     "h": "09:00"
+    },
+    {
+     "d": 22,
+     "t": "Gym",
+     "h": "09:0018:15"
+    }
+   ],
+   "trail": [
+    "Click at (0.56, 0.51)",
+    "Click at (0.50, 0.46)",
+    "Type \"Gym\"",
+    "Click at (0.50, 0.55)",
+    "Type \"18:15\"",
+    "Click at (0.39, 0.61)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "notes2",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 8,
+   "seconds": 16.6,
+   "thinking": [
+    1.01,
+    0.62,
+    0.52,
+    0.71,
+    0.68,
+    2.27,
+    2.23,
+    2.22
+   ],
+   "text": "I tried the same thing five times.",
+   "state": {
+    "saved": {
+     "Ideas": "Learn to bake bread",
+     "Groceries": "milk\nrice\napples",
+     "Wifi": "Router is in the hall cupboard"
+    }
+   },
+   "trail": [
+    "Click at (0.25, 0.14)",
+    "Click at (0.59, 0.34)",
+    "Type \"Learn guitar\"",
+    "Click at (0.37, 0.21)",
+    "Click at (0.37, 0.21)",
+    "Click at (0.37, 0.21)",
+    "Click at (0.37, 0.21)",
+    "Click at (0.37, 0.21)"
+   ]
+  },
+  {
+   "task": "email2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "answer",
+   "steps": 2,
+   "seconds": 2.4,
+   "thinking": [
+    0.91,
+    0.48
+   ],
+   "text": "19 January",
+   "state": {
+    "sent": []
+   },
+   "trail": [
+    "Click at (0.20, 0.36)",
+    "Answer"
+   ]
+  },
+  {
+   "task": "settings2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 3.6,
+   "thinking": [
+    0.75,
+    0.59,
+    0.47
+   ],
+   "text": "",
+   "state": {
+    "dark": false,
+    "size": "Medium",
+    "motion": false,
+    "sounds": true,
+    "badges": false,
+    "share": false
+   },
+   "trail": [
+    "Click at (0.25, 0.18)",
+    "Click at (0.81, 0.21)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "shop2",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "too_many_steps",
+   "steps": 25,
+   "seconds": 74.4,
+   "thinking": [
+    0.77,
+    0.62,
+    0.6,
+    0.65,
+    0.71,
+    2.21,
+    2.18,
+    2.23,
+    2.32,
+    2.42,
+    2.38,
+    2.36,
+    2.33,
+    2.31,
+    2.55,
+    2.45,
+    2.59,
+    2.42,
+    2.34,
+    2.41,
+    2.34,
+    2.4,
+    2.69,
+    2.46,
+    2.57
+   ],
+   "text": "",
+   "state": {
+    "cart": {
+     "Yellow mug": 13,
+     "White mug": 10
+    },
+    "cookies": "rejected"
+   },
+   "trail": [
+    "Click at (0.87, 0.96)",
+    "Click at (0.72, 0.62)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.78, 0.83)",
+    "Click at (0.55, 0.45)",
+    "Click at (0.78, 0.83)"
+   ]
+  },
+  {
+   "task": "seats2",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 6,
+   "seconds": 18.4,
+   "thinking": [
+    2.68,
+    4.81,
+    0.71,
+    0.7,
+    0.75,
+    2.29
+   ],
+   "text": "",
+   "state": {
+    "show": "17:00",
+    "seats": [
+     "B2",
+     "B3",
+     "B6"
+    ],
+    "booked": true
+   },
+   "trail": [
+    "Click at (0.26, 0.26)",
+    "Click at (0.39, 0.36)",
+    "Click at (0.43, 0.36)",
+    "Click at (0.56, 0.36)",
+    "Click at (0.78, 0.57)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "files2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 4.5,
+   "thinking": [
+    1.15,
+    0.61,
+    0.54
+   ],
+   "text": "",
+   "state": [
+    "budget-2026.xlsx",
+    "holiday-photos.zip",
+    "report-draft.txt",
+    "report-old.txt"
+   ],
+   "trail": [
+    "Right at (0.48, 0.38)",
+    "Click at (0.54, 0.53)",
+    "Finish"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "model": "flash",
+ "name": "FlashCUA-Qwen3.5-4B",
+ "load_seconds": 6.7,
+ "vram_before": 153,
+ "vram_peak": 4563,
+ "vram_used": 4410,
+ "command": [
+  "llama-server.exe",
+  "-m",
+  "FlashCUA-Qwen3.5-4B-Q4_K_M.gguf",
+  "--mmproj",
+  "mmproj-FlashCUA-Qwen3.5-4B-F16.gguf",
+  "-ngl",
+  "99",
+  "-c",
+  "16384",
+  "-np",
+  "1",
+  "--jinja",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "8091"
+ ],
+ "request": {
+  "temperature": 0,
+  "max_tokens": 512,
+  "stop": [
+   "\u00bb"
+  ],
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "finished": "2026-12-31T10:39:14"
+}

@@ -1,0 +1,73 @@
+{
+ "model": "gui-owl",
+ "settings": {
+  "adapter": "owl",
+  "server": "llama_cpp",
+  "program": "../benchmark/tools/llama/llama-server.exe",
+  "gguf": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf",
+  "mmproj": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf",
+  "port": 8095,
+  "context": 10240,
+  "image_width": 1280,
+  "explain": true,
+  "past_screenshots": 4,
+  "request": {
+   "temperature": 0,
+   "max_tokens": 512
+  }
+ },
+ "rows": [
+  {
+   "task": "caption",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 5,
+   "seconds": 12.2,
+   "thinking": [
+    2.11,
+    1.28,
+    1.33,
+    1.45,
+    1.45
+   ],
+   "text": "I tried the same thing five times.",
+   "state": {
+    "sent": []
+   },
+   "trail": [
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam."
+   ]
+  },
+  {
+   "task": "caption2",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 5,
+   "seconds": 10.6,
+   "thinking": [
+    1.55,
+    1.24,
+    1.32,
+    1.4,
+    1.48
+   ],
+   "text": "I tried the same thing five times.",
+   "state": {
+    "sent": []
+   },
+   "trail": [
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam.",
+    "Click on the \"Sam\" chat entry in the left sidebar to open the chat with Sam."
+   ]
+  }
+ ]
+}

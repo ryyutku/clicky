@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css><title>Files</title><header><b>Files</b><span>Documents</span></header><main><div class=card><table id=f></table></div></main><div id=menu class="card hide" style="position:fixed;width:170px;padding:6px"></div>
+<script>let state=['budget-2026.xlsx','holiday-photos.zip','report-draft.txt','report-old.txt','shopping.txt'],ed=-1;const D=['4 Jan','2 Jan','30 Dec','11 Nov','28 Dec'];
+function draw(){f.innerHTML='<tr><th>Name<th>Modified'+state.map((n,i)=>'<tr class=item oncontextmenu="mn(event,'+i+')"><td>'+(ed==i?'<input type=text id=e value="'+n+'" onkeydown="if(event.key==\'Enter\')sv()" onblur="sv()">':'📄 '+n)+'<td>'+D[i]).join('');if(ed>=0){e.focus();e.select()}}
+function sv(){if(ed<0)return;if(e.value.trim())state[ed]=e.value.trim();ed=-1;setTimeout(draw)}
+function mn(ev,i){ev.preventDefault();menu.classList.remove('hide');menu.style.left=ev.clientX+'px';menu.style.top=ev.clientY+'px';menu.innerHTML=['Open','Copy','Rename','Delete'].map(x=>'<div class=item style="padding:7px 10px" onclick="ac(\''+x+'\','+i+')">'+x+'</div>').join('')}
+function ac(x,i){menu.classList.add('hide');if(x=='Rename'){ed=i;draw()}if(x=='Delete'){state.splice(i,1);draw()}}onclick=ev=>{if(!menu.contains(ev.target))menu.classList.add('hide')};draw()</script>

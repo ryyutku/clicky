@@ -1,0 +1,87 @@
+{
+ "model": "qwen3-vl",
+ "settings": {
+  "adapter": "qwen",
+  "server": "openai",
+  "url": "http://127.0.0.1:11434/v1",
+  "model": "qwen3-vl:4b",
+  "image_width": 1280,
+  "explain": true,
+  "past_screenshots": 1,
+  "request": {
+   "temperature": 0,
+   "max_tokens": 4096
+  }
+ },
+ "rows": [
+  {
+   "task": "trains",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 27.5,
+   "thinking": [
+    17.9,
+    4.1,
+    3.2
+   ],
+   "text": "",
+   "state": {
+    "booked": "10:41"
+   },
+   "trail": [
+    "Click at (0.80, 0.51)",
+    "Click at (0.28, 0.30)",
+    "Finish"
+   ]
+  },
+  {
+   "task": "email2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "answer",
+   "steps": 2,
+   "seconds": 6.8,
+   "thinking": [
+    3.44,
+    2.31
+   ],
+   "text": "19 January",
+   "state": {
+    "sent": []
+   },
+   "trail": [
+    "Click at (0.20, 0.36)",
+    "Answer"
+   ]
+  },
+  {
+   "task": "settings2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 12.4,
+   "thinking": [
+    4.23,
+    3.04,
+    3.26
+   ],
+   "text": "",
+   "state": {
+    "dark": false,
+    "size": "Medium",
+    "motion": false,
+    "sounds": true,
+    "badges": false,
+    "share": false
+   },
+   "trail": [
+    "Click at (0.24, 0.17)",
+    "Click at (0.80, 0.20)",
+    "Finish"
+   ]
+  }
+ ]
+}

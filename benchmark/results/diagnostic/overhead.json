@@ -1,0 +1,9 @@
+{
+ "take screenshot (not kept)": 41.74,
+ "shrink + JPEG + base64": 73.38,
+ "build request": 2.71,
+ "read reply": 0.02,
+ "compare two screens": 18.62,
+ "small compare": 10.64,
+ "total": 147.1
+}

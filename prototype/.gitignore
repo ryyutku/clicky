@@ -1,0 +1,6 @@
+runs/
+logs/
+voices/
+__pycache__/
+.venv/
+settings.json

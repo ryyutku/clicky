@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css><title>Notes</title><header><b>Notes</b></header><main class=row style="align-items:flex-start"><div class=card style="width:250px" id=l></div><div class=card style="flex:1" id=e><p class=mut>Choose a note</p></div></main>
+<script>let state={saved:{'Ideas':'Learn to bake bread','Groceries':'milk\nrice\napples','Wifi':'Router is in the hall cupboard'}};
+l.innerHTML=Object.keys(state.saved).map(n=>'<p class=item style="padding:9px;margin:0" onclick="op(\''+n+'\')">'+n+'</p>').join('');
+function op(n){e.innerHTML='<h2>'+n+'</h2><textarea id=b rows=12></textarea><p class=row><button class=p onclick="state.saved[\''+n+'\']=b.value;ok.textContent=\'Saved\'">Save</button><span class=ok id=ok></span></p>';b.value=state.saved[n]}</script>

@@ -1,0 +1,32 @@
+[
+ {
+  "width": 640,
+  "total_ms": 300,
+  "prompt_ms": 141,
+  "answer_ms": 126,
+  "encode_ms_log": 7,
+  "n_enc": 8,
+  "prompt_tokens": 292,
+  "answer_tokens": 12
+ },
+ {
+  "width": 960,
+  "total_ms": 456,
+  "prompt_ms": 270,
+  "answer_ms": 143,
+  "encode_ms_log": 10,
+  "n_enc": 8,
+  "prompt_tokens": 562,
+  "answer_tokens": 13
+ },
+ {
+  "width": 1280,
+  "total_ms": 794,
+  "prompt_ms": 523,
+  "answer_ms": 247,
+  "encode_ms_log": 160,
+  "n_enc": 8,
+  "prompt_tokens": 972,
+  "answer_tokens": 21
+ }
+]

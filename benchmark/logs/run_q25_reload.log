@@ -1,0 +1,12 @@
+q25 30/180 ok=17
+q25 60/180 ok=25
+q25 90/180 ok=42
+q25 120/180 ok=51
+q25 150/180 ok=62
+q25 180/180 ok=74
+{"model": "q25", "name": "Qwen2.5-VL-3B (yours)", "load_seconds": 4.9, "vram_before": 158, "vram_peak": 4930, "vram_used": 4772, "command": ["ollama", "qwen2.5vl:3b", "100% on GPU", "fb90415cde1e"], "request": {"options": {"temperature": 0, "num_predict": 512}}, "finished": "2026-12-31T19:02:46"}
+Qwen3-VL-4B (yours) 66.3
+GUI-Owl-1.5-4B 61.1
+tuk-cua-4B 58.3
+FlashCUA-Qwen3.5-4B 37.3
+Qwen2.5-VL-3B (yours) 46.5

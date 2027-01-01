@@ -1,0 +1,24 @@
+flash 30/180 ok=10
+flash 60/180 ok=22
+flash 90/180 ok=33
+flash 120/180 ok=42
+flash 150/180 ok=42
+flash 180/180 ok=42
+{"model": "flash", "name": "FlashCUA-Qwen3.5-4B", "load_seconds": 6.7, "vram_before": 153, "vram_peak": 4563, "vram_used": 4410, "command": ["llama-server.exe", "-m", "FlashCUA-Qwen3.5-4B-Q4_K_M.gguf", "--mmproj", "mmproj-FlashCUA-Qwen3.5-4B-F16.gguf", "-ngl", "99", "-c", "16384", "-np", "1", "--jinja", "--host", "127.0.0.1", "--port", "8091"], "request": {"temperature": 0, "max_tokens": 512, "stop": ["\u00bb"], "chat_template_kwargs": {"enable_thinking": false}}, "finished": "2026-12-31T10:39:14"}
+owl 30/180 ok=22
+owl 60/180 ok=38
+owl 90/180 ok=59
+owl 120/180 ok=75
+owl 150/180 ok=94
+owl 180/180 ok=109
+{"model": "owl", "name": "GUI-Owl-1.5-4B", "load_seconds": 9.7, "vram_before": 153, "vram_peak": 6499, "vram_used": 6346, "command": ["llama-server.exe", "-m", "GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf", "--mmproj", "GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf", "-ngl", "99", "-c", "16384", "-np", "1", "--jinja", "--host", "127.0.0.1", "--port", "8091"], "request": {"temperature": 0, "max_tokens": 512}, "finished": "2026-12-31T10:44:15"}
+tuk 30/180 ok=23
+tuk 60/180 ok=40
+tuk 90/180 ok=63
+tuk 120/180 ok=77
+tuk 150/180 ok=99
+tuk 180/180 ok=119
+{"model": "tuk", "name": "tuk-cua-4B", "load_seconds": 10.3, "vram_before": 153, "vram_peak": 5119, "vram_used": 4966, "command": ["llama-server.exe", "-m", "Holo-3.1-4B.Q4_K_M.gguf", "--mmproj", "Holo-3.1-4B.mmproj-f16.gguf", "-ngl", "99", "-c", "16384", "-np", "1", "--jinja", "--host", "127.0.0.1", "--port", "8091", "--lora", "tuk-cua-4B-lora-f16.gguf"], "request": {"temperature": 0.8, "top_p": 0.95, "top_k": 20, "max_tokens": 4096, "tool_choice": "required", "chat_template_kwargs": {"enable_thinking": true}}, "finished": "2026-12-31T10:57:54"}
+GUI-Owl-1.5-4B 61.1
+tuk-cua-4B 58.3
+FlashCUA-Qwen3.5-4B 37.3

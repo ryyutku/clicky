@@ -1,0 +1,7 @@
+OK 2026-12-31T10:02:42+05:30 models/FlashCUA-Qwen3.5-4B-GGUF/mmproj-FlashCUA-Qwen3.5-4B-F16.gguf
+OK 2026-12-31T10:14:45+05:30 models/FlashCUA-Qwen3.5-4B-GGUF/FlashCUA-Qwen3.5-4B-Q4_K_M.gguf
+OK 2026-12-31T10:15:29+05:30 models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf
+OK 2026-12-31T10:20:36+05:30 models/Holo-3.1-4B-GGUF/Holo-3.1-4B.mmproj-f16.gguf
+OK 2026-12-31T10:21:59+05:30 models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf
+OK 2026-12-31T10:25:25+05:30 models/Holo-3.1-4B-GGUF/Holo-3.1-4B.Q4_K_M.gguf
+OK 2026-12-31T10:25:58+05:30 models/tuk-cua-4B/adapter/adapter_model.safetensors

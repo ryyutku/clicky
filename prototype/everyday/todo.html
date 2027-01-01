@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=style.css><title>My tasks</title><header><b>My tasks</b></header><main><div class=card><h2>Today</h2><div class=row><input type=text id=t placeholder="Add a task"><button class=p onclick=add()>Add</button></div><div id=l></div></div></main>
+<script>let state=[{n:'Water plants',d:0},{n:'Pay window cleaner',d:0},{n:'Book haircut',d:0}];const t=document.getElementById('t');
+function draw(){l.innerHTML=state.map((s,i)=>'<p class=row><input type=checkbox style="width:19px;height:19px" '+(s.d?'checked':'')+' onchange="state['+i+'].d=+this.checked;draw()"><span style="'+(s.d?'text-decoration:line-through;color:#888':'')+'">'+s.n.replace(/</g,'&lt;')+'</span></p>').join('')}
+function add(){if(t.value.trim()){state.push({n:t.value.trim(),d:0});t.value='';draw()}}t.onkeydown=e=>{if(e.key=='Enter')add()};draw()</script>

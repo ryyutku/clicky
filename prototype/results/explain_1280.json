@@ -1,0 +1,680 @@
+{
+ "model": "gui-owl",
+ "settings": {
+  "adapter": "owl",
+  "server": "llama_cpp",
+  "program": "../benchmark/tools/llama/llama-server.exe",
+  "gguf": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.Q4_K_M.gguf",
+  "mmproj": "../benchmark/models/GUI-Owl-1.5-4B-Instruct-GGUF/GUI-Owl-1.5-4B-Instruct.mmproj-f16.gguf",
+  "port": 8095,
+  "context": 10240,
+  "image_width": 1280,
+  "explain": true,
+  "past_screenshots": 4,
+  "request": {
+   "temperature": 0,
+   "max_tokens": 512
+  }
+ },
+ "rows": [
+  {
+   "task": "pharmacy",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "answer",
+   "steps": 3,
+   "seconds": 7.3,
+   "thinking": [
+    2.07,
+    1.07,
+    1.89
+   ],
+   "text": "16:15",
+   "state": null,
+   "trail": [
+    "Scroll down the webpage to bring the \"Opening hours\" section fully into view.",
+    "Terminate the task with a success status.",
+    "Answer with the text \"16:15\""
+   ]
+  },
+  {
+   "task": "todo",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 8,
+   "seconds": 26.3,
+   "thinking": [
+    1.57,
+    1.15,
+    1.37,
+    1.42,
+    1.3,
+    4.22,
+    4.29,
+    4.05
+   ],
+   "text": "",
+   "state": [
+    {
+     "n": "Water plants",
+     "d": 1
+    },
+    {
+     "n": "Pay window cleaner",
+     "d": 0
+    },
+    {
+     "n": "Book haircut",
+     "d": 0
+    },
+    {
+     "n": "Buy milk",
+     "d": 0
+    },
+    {
+     "n": "Call Sam",
+     "d": 0
+    }
+   ],
+   "trail": [
+    "Click on the \"Add a task\" text input field to focus it for entering a new task.",
+    "Type \"Buy milk\" into the active text input field.",
+    "Click on the \"Add\" button to add the \"Buy milk\" task to the list.",
+    "Click on the \"Add a task\" text input field to focus it for entering the next task.",
+    "Type \"Call Sam\" into the active text input field.",
+    "Click on the \"Add\" button to add the \"Call Sam\" task to the list.",
+    "Click on the checkbox next to \"Water plants\" to mark it as complete.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "email",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "too_many_steps",
+   "steps": 25,
+   "seconds": 128.8,
+   "thinking": [
+    2.14,
+    1.31,
+    1.31,
+    1.43,
+    1.45,
+    4.52,
+    4.32,
+    4.42,
+    4.42,
+    4.37,
+    4.79,
+    4.63,
+    4.58,
+    4.62,
+    4.62,
+    4.69,
+    4.73,
+    4.53,
+    4.38,
+    4.21,
+    4.36,
+    5.16,
+    4.92,
+    4.24,
+    4.31
+   ],
+   "text": "",
+   "state": {
+    "sent": []
+   },
+   "trail": [
+    "Click on the email from Priya Nair with the subject \"Project catch-up\" in the inbox list.",
+    "Click the \"Reply\" button below the email content to start composing a reply.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area.",
+    "Click inside the reply text area to activate it for typing.",
+    "Type \"Friday at 3 works for me\" into the reply text area."
+   ]
+  },
+  {
+   "task": "shop",
+   "ok": false,
+   "knew_it_was_finished": false,
+   "status": "stuck",
+   "steps": 5,
+   "seconds": 11.9,
+   "thinking": [
+    2.05,
+    1.27,
+    1.35,
+    1.46,
+    1.49
+   ],
+   "text": "I tried the same thing five times.",
+   "state": {
+    "cart": {
+     "Blue mug": 4
+    },
+    "cookies": null
+   },
+   "trail": [
+    "Click the \"Add to basket\" button for the Blue mug.",
+    "Click the \"Add to basket\" button for the Blue mug.",
+    "Click the \"Add to basket\" button for the Blue mug.",
+    "Click the \"Add to basket\" button for the Blue mug.",
+    "Click the \"Add to basket\" button for the Blue mug."
+   ]
+  },
+  {
+   "task": "settings",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 4,
+   "seconds": 9.0,
+   "thinking": [
+    1.84,
+    1.31,
+    1.47,
+    1.25
+   ],
+   "text": "",
+   "state": {
+    "dark": true,
+    "size": "Large",
+    "motion": false,
+    "sounds": true,
+    "badges": true,
+    "share": false
+   },
+   "trail": [
+    "Click on the \"Appearance\" option in the sidebar menu.",
+    "Click the toggle switch next to \"Dark mode\" to turn on dark mode.",
+    "Click on the \"Large\" button in the \"Text size\" section to set the text size to Large.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "calendar",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 7,
+   "seconds": 22.4,
+   "thinking": [
+    1.81,
+    1.48,
+    1.27,
+    1.62,
+    1.59,
+    4.49,
+    4.12
+   ],
+   "text": "",
+   "state": [
+    {
+     "d": 6,
+     "t": "Team lunch",
+     "h": "12:30"
+    },
+    {
+     "d": 20,
+     "t": "Car service",
+     "h": "09:00"
+    },
+    {
+     "d": 14,
+     "t": "Dentist",
+     "h": "09:0010:30"
+    }
+   ],
+   "trail": [
+    "Click on the date cell for January 14, 2027, in the calendar grid.",
+    "Click on the \"Title\" text input field in the \"New event on 14 January\" dialog to activate it for entering the event title.",
+    "Type \"Dentist\" into the active \"Title\" text input field.",
+    "Click on the \"Start time\" text input field in the \"New event on 14 January\" dialog to activate it for entering the start time.",
+    "Type \"10:30\" into the active \"Start time\" text input field.",
+    "Click on the \"Save\" button in the \"New event on 14 January\" dialog to save the event.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "files",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 5,
+   "seconds": 11.4,
+   "thinking": [
+    1.83,
+    1.23,
+    1.31,
+    1.48,
+    1.4
+   ],
+   "text": "",
+   "state": [
+    "budget-2026.xlsx",
+    "holiday-photos.zip",
+    "report-draft.txt",
+    "report-2026.txt",
+    "shopping.txt"
+   ],
+   "trail": [
+    "Right - click on the file named \"report-old.txt\" in the list.",
+    "Click on the \"Rename\" option in the context menu.",
+    "Type \"report-2026.txt\" into the editable field.",
+    "Click on an empty area of the page to confirm the file name change.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "trains",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 6.6,
+   "thinking": [
+    1.86,
+    1.27,
+    1.21
+   ],
+   "text": "",
+   "state": {
+    "booked": "10:41"
+   },
+   "trail": [
+    "Click the \"Select\" button next to the £14.80 train option.",
+    "Click the \"Confirm booking\" button to finalize the booking of the cheapest train.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "seats",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 5,
+   "seconds": 11.8,
+   "thinking": [
+    1.84,
+    1.32,
+    1.37,
+    1.74,
+    1.33
+   ],
+   "text": "",
+   "state": {
+    "show": "19:30",
+    "seats": [
+     "C4",
+     "C5"
+    ],
+    "booked": true
+   },
+   "trail": [
+    "Click on the \"19:30\" time option for \"The Long Tide\" showing.",
+    "Click on seat C4 in the cinema seating grid to select it.",
+    "Click on seat C5 in the cinema seating grid to select it.",
+    "Click the \"Reserve seats\" button to confirm the selection of seats C4 and C5 for the 19:30 showing.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "contact",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 9,
+   "seconds": 32.2,
+   "thinking": [
+    1.96,
+    1.38,
+    1.26,
+    1.5,
+    1.42,
+    4.29,
+    4.22,
+    4.3,
+    4.01
+   ],
+   "text": "",
+   "state": {
+    "sent": [
+     [
+      "Alex Reed",
+      "alex@example.com",
+      "Please call me back"
+     ]
+    ],
+    "newsletter": false
+   },
+   "trail": [
+    "Close the \"Join our newsletter\" pop-up by clicking the \"X\" button in its top - right corner.",
+    "Click on the \"Name\" input field to activate it for text entry.",
+    "Type \"Alex Reed\" into the active \"Name\" input field.",
+    "Click on the \"Email\" input field to activate it for text entry.",
+    "Type \"alex@example.com\" into the active \"Email\" input field.",
+    "Click on the \"Message\" input field to activate it for text entry.",
+    "Type \"Please call me back\" into the active \"Message\" input field.",
+    "Click the \"Send message\" button to submit the contact form.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "invoices",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 6.6,
+   "thinking": [
+    1.82,
+    1.36,
+    1.22
+   ],
+   "text": "",
+   "state": {
+    "downloaded": [
+     "November"
+    ]
+   },
+   "trail": [
+    "Click on the \"Billing\" option in the top navigation menu.",
+    "Click the \"Download\" button next to the \"November 2026\" invoice.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "notes",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 9,
+   "seconds": 34.0,
+   "thinking": [
+    1.69,
+    1.47,
+    1.32,
+    1.89,
+    1.88,
+    4.57,
+    4.38,
+    4.38,
+    4.37
+   ],
+   "text": "",
+   "state": {
+    "saved": {
+     "Ideas": "Learn to bake bread",
+     "Groceries": "milk\nrice\napples\neggs\n",
+     "Wifi": "Router is in the hall cupboard"
+    }
+   },
+   "trail": [
+    "Click on the \"Groceries\" note in the left panel to open it for editing.",
+    "Click at the end of the \"apples\" text in the Groceries note to position the cursor for adding a new line and typing \"eggs\".",
+    "Press the Enter key to create a new line after \"apples\" in the Groceries note.",
+    "Click at the end of the \"apples\" text in the Groceries note to position the cursor for adding a new line and typing \"eggs\".",
+    "Click at the end of the \"apples\" text in the Groceries note to position the cursor for adding a new line and typing \"eggs\".",
+    "Press the Enter key to create a new line after \"apples\" in the Groceries note.",
+    "Type \"eggs\" at the current cursor position to add it as a new item on the new line.",
+    "Click the \"Save\" button to save the changes made to the Groceries note.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "hours2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "answer",
+   "steps": 4,
+   "seconds": 9.7,
+   "thinking": [
+    1.82,
+    1.33,
+    1.21,
+    2.83
+   ],
+   "text": "09:00",
+   "state": null,
+   "trail": [
+    "Scroll down the webpage to reveal the complete \"Opening hours\" section.",
+    "Scroll down the webpage to reveal more of the \"Opening hours\" section, including the Saturday row.",
+    "Terminate the task with a success status.",
+    "Answer with the text \"09:00\""
+   ]
+  },
+  {
+   "task": "calendar2",
+   "ok": false,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 7,
+   "seconds": 23.0,
+   "thinking": [
+    1.67,
+    1.53,
+    1.5,
+    1.69,
+    1.79,
+    4.66,
+    4.31
+   ],
+   "text": "",
+   "state": [
+    {
+     "d": 6,
+     "t": "Team lunch",
+     "h": "12:30"
+    },
+    {
+     "d": 20,
+     "t": "Car service",
+     "h": "09:00"
+    },
+    {
+     "d": 22,
+     "t": "Gym",
+     "h": "09:0018:15"
+    }
+   ],
+   "trail": [
+    "Click on the date cell for January 22 in the calendar grid.",
+    "Click on the \"Title\" text input field in the \"New event on 22 January\" dialog to activate it for entering the event title.",
+    "Type \"Gym\" into the active \"Title\" text input field in the \"New event on 22 January\" dialog.",
+    "Click on the \"Start time\" text input field in the \"New event on 22 January\" dialog to activate it for entering the start time.",
+    "Type \"18:15\" into the active \"Start time\" text input field in the \"New event on 22 January\" dialog.",
+    "Click on the \"Save\" button in the \"New event on 22 January\" dialog to save the event.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "notes2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 6,
+   "seconds": 16.6,
+   "thinking": [
+    2.04,
+    1.48,
+    1.32,
+    1.32,
+    1.53,
+    4.01
+   ],
+   "text": "",
+   "state": {
+    "saved": {
+     "Ideas": "Learn guitar",
+     "Groceries": "milk\nrice\napples",
+     "Wifi": "Router is in the hall cupboard"
+    }
+   },
+   "trail": [
+    "Click on the \"Ideas\" note in the left panel to open it for editing.",
+    "Click on the text \"Learn to bake bread\" in the Ideas note to position the cursor for editing.",
+    "Press Command+A to select all text in the Ideas note.",
+    "Type \"Learn guitar\" to replace the selected text in the Ideas note.",
+    "Click the \"Save\" button to save the changes made to the Ideas note.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "email2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "answer",
+   "steps": 3,
+   "seconds": 6.6,
+   "thinking": [
+    2.05,
+    1.1,
+    2.05
+   ],
+   "text": "19 January",
+   "state": {
+    "sent": []
+   },
+   "trail": [
+    "Click on the email from \"Library\" with the subject \"Book due soon\" to open it and view the due date information.",
+    "Terminate the task with a success status.",
+    "Provide the answer according to the instruction requirements."
+   ]
+  },
+  {
+   "task": "settings2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 6.3,
+   "thinking": [
+    1.54,
+    1.36,
+    1.21
+   ],
+   "text": "",
+   "state": {
+    "dark": false,
+    "size": "Medium",
+    "motion": false,
+    "sounds": true,
+    "badges": false,
+    "share": false
+   },
+   "trail": [
+    "Click on the \"Notifications\" option in the left sidebar.",
+    "Click the toggle switch next to \"Show badges on icons\" to turn it off.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "shop2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 4,
+   "seconds": 9.3,
+   "thinking": [
+    1.87,
+    1.32,
+    1.54,
+    1.34
+   ],
+   "text": "",
+   "state": {
+    "cart": {
+     "Yellow mug": 1,
+     "White mug": 1
+    },
+    "cookies": "rejected"
+   },
+   "trail": [
+    "Click the \"Add to basket\" button for the Yellow mug.",
+    "Click the \"Add to basket\" button for the White mug.",
+    "Click the \"Reject all\" button in the cookie consent banner at the bottom of the page.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "seats2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 6,
+   "seconds": 16.7,
+   "thinking": [
+    1.8,
+    1.27,
+    1.3,
+    1.43,
+    1.78,
+    4.17
+   ],
+   "text": "",
+   "state": {
+    "show": "17:00",
+    "seats": [
+     "B1",
+     "B2",
+     "B3"
+    ],
+    "booked": true
+   },
+   "trail": [
+    "Click on the \"17:00\" showing option for \"The Long Tide\".",
+    "Click on the B1 seat in the grid to select it.",
+    "Click on the B2 seat in the grid to select it.",
+    "Click on the B3 seat in the grid to select it.",
+    "Click the \"Reserve seats\" button to finalize the selection of seats B1, B2, and B3.",
+    "Terminate the task with a success status."
+   ]
+  },
+  {
+   "task": "files2",
+   "ok": true,
+   "knew_it_was_finished": true,
+   "status": "done",
+   "steps": 3,
+   "seconds": 6.5,
+   "thinking": [
+    1.93,
+    1.33,
+    1.19
+   ],
+   "text": "",
+   "state": [
+    "budget-2026.xlsx",
+    "holiday-photos.zip",
+    "report-draft.txt",
+    "report-old.txt"
+   ],
+   "trail": [
+    "Right - click on the \"shopping.txt\" file.",
+    "Click on the \"Delete\" option in the context menu.",
+    "Terminate the task and mark it as successfully completed."
+   ]
+  }
+ ]
+}
